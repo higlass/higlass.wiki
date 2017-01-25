@@ -29,3 +29,7 @@
 ```
 
 ![image](https://cloud.githubusercontent.com/assets/2143629/22305664/5adfbf08-e30a-11e6-8a5e-0371945bd559.png)
+
+#### Heatmap
+
+![image](https://cloud.githubusercontent.com/assets/2143629/22305731/a14085d6-e30a-11e6-9816-2dcaa92183e1.png)
