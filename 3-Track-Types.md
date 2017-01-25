@@ -14,3 +14,18 @@
 ![image](https://cloud.githubusercontent.com/assets/2143629/22305536/df9d7d94-e309-11e6-8112-fe486ac7c604.png)
 
 
+### Gene annotations
+
+```
+    {
+      "type": "horizontal-gene-annotations",
+      "height": 60,
+      "tilesetUid": "dd",
+      "server": "52.45.229.11",
+      "position": "top",
+      "uid": "D00ffLKHSGqwp4r64sSU7A",
+      "name": "Gene Annotations",
+    }
+```
+
+![image](https://cloud.githubusercontent.com/assets/2143629/22305664/5adfbf08-e30a-11e6-8a5e-0371945bd559.png)
