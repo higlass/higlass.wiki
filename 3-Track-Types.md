@@ -51,3 +51,18 @@
 ```
 
 ![image](https://cloud.githubusercontent.com/assets/2143629/22305731/a14085d6-e30a-11e6-9816-2dcaa92183e1.png)
+
+#### Line
+
+![image](https://cloud.githubusercontent.com/assets/2143629/22305916/45701a90-e30b-11e6-8985-fba26f54ec96.png)
+
+```
+          {
+            "server": "52.45.229.11",
+            "tilesetUid": "a1",
+            "serverUidKey": "52.45.229.11/a1",
+            "name": "CTCF GM12878 Std Sig",
+            "type": "horizontal-line",
+            "height": 39
+          }
+```
