@@ -32,4 +32,24 @@
 
 #### Heatmap
 
+```
+    {
+      "uid": "hm1",
+      "server": "52.45.229.11",
+      "tilesetUid": "aa",
+      "type": "heatmap",
+      "position": "center",
+      "options": {
+        "colorRange": [
+          "#FFFFFF",
+          "#F8E71C",
+          "#F5A623",
+          "#D0021B"
+        ],
+        "maxZoom": null
+      },
+      "name": "Dixon2015-H1_TB-HindIII-allreps-filtered.10kb.multires.cool"
+    }
+```
+
 ![image](https://cloud.githubusercontent.com/assets/2143629/22305731/a14085d6-e30a-11e6-9816-2dcaa92183e1.png)
