@@ -1,26 +1,11 @@
-The preset color maps conform to the names in `matplotlib`. Their values can be calculated using the following code in a matplotlib notebook:
+#### Changing heatmap colormap
 
-```python
-%matplotlib inline
+The colormap for contact matrices can be changed from the 'track config' menu at the upper right corner of the heatmap. From there one can select from a number of preset color maps (`afmhot`, `hot`, `jet` ...):
 
-import matplotlib.pyplot as plt
-import matplotlib as mpl
+![image](https://cloud.githubusercontent.com/assets/2143629/22408716/5fb7338c-e64b-11e6-9e6f-e4699c8c5288.png)
 
-import numpy as np
-import matplotlib.cm as cm
+These presets roughly correspond to the some of the examples available from [`matplotlib`](http://matplotlib.org/examples/color/colormaps_reference.html) and are defined in the file `app/scripts/config.js`. 
 
-# create two input value ranges
-granularity = 5;
-gradient1 = np.linspace(0, 1, granularity)
+Custom color map values can also be set by selecting 'Custom ...':
 
-for cm_name, cmap in [("jet", cm.jet), ('afmhot', cm.afmhot), 
-                      ('hot', cm.hot), ('bwr', cm.bwr),
-                      ('cubehelix', cm.cubehelix), ('rainbow', cm.rainbow)]:
-    norm = mpl.colors.Normalize(vmin=0, vmax=1)
-    sm = cm.ScalarMappable(norm=norm, cmap=cmap)
-
-    a = ["rgba" + str((int(256 * a[0]), int(256 * a[1]), int(256 * a[2]), a[3])) + "" 
-         for a in [sm.to_rgba(g) for g in gradient1]]
-
-    print cm_name, a
-```
+![image](https://cloud.githubusercontent.com/assets/2143629/22408898/f737494c-e64e-11e6-8962-74306827541c.png)
