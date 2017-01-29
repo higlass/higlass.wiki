@@ -1,6 +1,6 @@
 The preset color maps conform to the names in `matplotlib`. Their values can be calculated using the following code in a matplotlib notebook:
 
-```
+```python
 %matplotlib inline
 
 import matplotlib.pyplot as plt
