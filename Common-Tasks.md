@@ -28,7 +28,7 @@ Custom color map values can also be set by selecting 'Custom ...':
 <img src="https://cloud.githubusercontent.com/assets/2143629/22408898/f737494c-e64e-11e6-8962-74306827541c.png"
     width="200px" />
 
-In video form:
+There are also a number of preset colormaps that can be selected:
 
 ![feb-01-2017 10-52-23](https://cloud.githubusercontent.com/assets/2143629/22514199/8c6a0c38-e86c-11e6-80bf-1d1bf377ac66.gif)
 
