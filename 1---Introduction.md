@@ -1,1 +1,0 @@
-The documentation here is intended to give an overview of the available features of HiGlass.
