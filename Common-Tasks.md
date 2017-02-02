@@ -22,7 +22,7 @@ New views can be created by copying existing views. They can then be edited to d
 
 #### Replacing tracks
 
-
+A common task is to replace an existing track with another. This can be accomplished by either first closing the original track and then adding a new one in its place or simply selecting `Replace track` from a track's configuration menu:
 
 ![feb-01-2017 10-51-30](https://cloud.githubusercontent.com/assets/2143629/22514162/6b63c92a-e86c-11e6-89fd-2ff31eb97ec2.gif)
 
