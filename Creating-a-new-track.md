@@ -17,6 +17,7 @@
 
     * If you don't have a thumbnail for this track (which you should!), make it null
 
+```
     {
         type: 'horizontal-gene-annotations',
         datatype: ['gene-annotations'],
@@ -25,6 +26,7 @@
         name: 'Gene Annotations',
         thumbnail: null
     },
+```
 
 3. Copy the closest existing track in app/scripts/*Track.js and rename it to what you want it called
 
