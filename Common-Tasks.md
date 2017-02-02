@@ -1,5 +1,7 @@
 #### Adding a new track:
 
+Content in HiGlass is organized into tracks. Tracks can be located along the sides of the view or in the center. Each track can contain one or more series. Series can be backed by data (line charts, heatmaps), or they can be derived from the data (tile ids, axes).
+
 ![feb-01-2017 10-38-15](https://cloud.githubusercontent.com/assets/2143629/22513740/1f7e88ca-e86b-11e6-8455-ee1a584a1604.gif)
 
 #### Resizing a view:
