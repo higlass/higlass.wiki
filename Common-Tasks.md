@@ -26,7 +26,7 @@ New views can be created by copying existing views. They can then be edited to d
 
 ![feb-01-2017 10-51-30](https://cloud.githubusercontent.com/assets/2143629/22514162/6b63c92a-e86c-11e6-89fd-2ff31eb97ec2.gif)
 
-#### Changing the colormap
+#### Changing the heatmap's colormap
 
 The colormap for contact matrices can be changed from the 'track config' menu at the upper right corner of the heatmap. From there one can select from a number of preset color maps (`afmhot`, `hot`, `jet` ...):
 
@@ -45,6 +45,8 @@ There are also a number of preset colormaps that can be selected:
 ![feb-01-2017 10-52-23](https://cloud.githubusercontent.com/assets/2143629/22514199/8c6a0c38-e86c-11e6-80bf-1d1bf377ac66.gif)
 
 #### Adding track labels
+
+Track labels display the name of the dataset being displayed. Beware that having multiple series will lead to overlapping labels at the moment. This will be fixed in future releases.
 
 ![feb-01-2017 10-54-03](https://cloud.githubusercontent.com/assets/2143629/22514282/cd5a4078-e86c-11e6-86f3-2ee7adb43240.gif)
 
