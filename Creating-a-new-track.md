@@ -1,6 +1,6 @@
 ### Creating a new track
 
-1.  Create a new section in `views` in `app/scripts/MultiViewContainer`:
+* Create a new section in `views` in `app/scripts/MultiViewContainer`:
 
 
 ```
@@ -13,9 +13,8 @@
                     }
 ```
 
-2. Open `app/scripts/config.js` and add an entry for the new track type:
-
-    * If you don't have a thumbnail for this track (which you should!), make it null
+* Open `app/scripts/config.js` and add an entry for the new track type:
+    - If you don't have a thumbnail for this track (which you should!), make it null
 
 ```
     {
@@ -28,20 +27,20 @@
     },
 ```
 
-3. Copy the closest existing track in app/scripts/*Track.js and rename it to what you want it called
+* Copy the closest existing track in app/scripts/*Track.js and rename it to what you want it called
 
 ```bash
 cp app/scripts/HorizontalLine1DPixiTrack.js \
     app/scripts/HorizontalGeneAnnotationsTrack.js
 ```
 
-4. Open the new track and change its class name:
+* Open the new track and change its class name:
 
 ```javascript
 export class HorizontalGeneAnnotationsTrack extends HorizontalTiled1DPixiTrack {
 ```
 
-5. Open `app/scripts/TrackRenderer.js` and import the new track:
+* Open `app/scripts/TrackRenderer.js` and import the new track:
 
 ```javascript
 import {HorizontalGeneAnnotationsTrack} from './HorizontalGeneAnnotationsTrack.js';
@@ -53,12 +52,14 @@ Add instantiate the new track (in `createTrackObject`).
 case 'horizontal-gene-annotations':
     return new HorizontalGeneAnnotationsTrack(this.props.pixiStage, track.server, track.tilesetUid)
 ```
-6. Go back to the track and fill in the appropriate methods
+* Go back to the track and fill in the appropriate methods
 
-7. Add the new datatype to the horizontal-1d-tiles track if you want to be able to view its tiles.
+* Add the new datatype to the horizontal-1d-tiles track if you want to be able to view its tiles.
 
+```
         type: 'horizontal-1d-tiles',
         datatype: ['vector', 'stacked-interval', 'gene-annotation'],
+```
 
 ##### Scales
 
