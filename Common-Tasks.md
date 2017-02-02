@@ -10,13 +10,19 @@ Each dataset can often be displayed in multiple ways. A 2D dataset can be displa
 
 #### Resizing a view:
 
+Individual views can be resized but they always expand to fill the available vertical space.
+
 ![feb-01-2017 10-46-19](https://cloud.githubusercontent.com/assets/2143629/22513921/b22f8174-e86b-11e6-8f3f-8cd249f0311c.gif)
 
 #### Adding and removing views:
 
+New views can be created by copying existing views. They can then be edited to display different data.
+
 ![feb-01-2017 10-48-05](https://cloud.githubusercontent.com/assets/2143629/22514018/f5ca62f0-e86b-11e6-8278-b2516cbc0ecb.gif)
 
-#### Replacing the main heatmap
+#### Replacing tracks
+
+
 
 ![feb-01-2017 10-51-30](https://cloud.githubusercontent.com/assets/2143629/22514162/6b63c92a-e86c-11e6-89fd-2ff31eb97ec2.gif)
 
