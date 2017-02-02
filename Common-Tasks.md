@@ -1,11 +1,12 @@
-#### Adding a new track:
+#### Adding a new track
 
 Content in HiGlass is organized into tracks. Tracks can be located along the sides of the view or in the center. Each track can contain one or more series. Series can be backed by data (line charts, heatmaps), or they can be derived from the data (tile ids, axes).
 
 The most elementary task in HiGlass is adding a track. This can be done by clicking on the '+' sign of the view header and selecting a location where to add the new track. The list of available tracks is pulled from our server and filtered according to which datatypes can be displayed in this location. Generally, 1D data (e.g. from bigWig files) can be displayed on horizontal and vertical tracks while 2D data (heatmaps from cooler files) can be displayed in the center.
 
-![feb-01-2017 10-38-15](https://cloud.githubusercontent.com/assets/2143629/22513740/1f7e88ca-e86b-11e6-8455-ee1a584a1604.gif)
+Each dataset can often be displayed in multiple ways. A 2D dataset can be displayed as a heatmap or as a rendering of the tiles which it is retrieved as. 1D datasets can [currently] be displayed as lines or as tile outlines. Gene annotations can be displayed as exon-intron plots or as tile ids. 
 
+![feb-01-2017 10-38-15](https://cloud.githubusercontent.com/assets/2143629/22513740/1f7e88ca-e86b-11e6-8455-ee1a584a1604.gif)
 
 #### Resizing a view:
 
