@@ -1,4 +1,4 @@
-#### Overview
+#### Overview and Terminology
 
 HiGlass (HG) is organized into multiple levels of display.
 
