@@ -8,10 +8,7 @@ HiGlass (HG) is organized into multiple levels of display.
 4. View: A collection of tracks that share common axes. Views can be linked by zoom.
 5. Track: A region which contains plotted data. This can range from lines, gene annotations and axes on 1D tracks to heatmaps and annotations on 2D tracks.
 6. Series: A set of data which is plotted in a track. Multiple series can be displayed in a single track. Each series requires a track in order to be displayed. A track cannot exist without any series.
- 
-HiGlass Container. This is the javascript component that can 
 
-Content in HiGlass is organized into tracks. Tracks can be located along the sides of the view or in the center. Each track can contain one or more series. Series can be backed by data (line charts, heatmaps), or they can be derived from the data (tile ids, axes).
 
 #### Adding a new track
 
