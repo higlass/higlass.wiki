@@ -61,7 +61,7 @@ case 'horizontal-gene-annotations':
         datatype: ['vector', 'stacked-interval', 'gene-annotation'],
 ```
 
-##### Scales
+#### Scales
 
 Zoomed scales:
 
@@ -104,7 +104,7 @@ function. It omits the `drawTile` function because it wouldn't do anything and
 relies on the `zoomed` function to alter the graphic's translate and scale
 factor to change the view.
 
-##### Implement the `drawTile(tile)` method:
+#### Implement the `drawTile(tile)` method:
 
 Within the `tile` structure there is the `tileData` member which contains the
 data retrieved from the server. The `tile` object itself contains the following
@@ -149,7 +149,7 @@ so that we can create a layout where all the elements are considered and there's
 overlaps.
 
 
-##### Debugging notes
+#### Debugging notes
 
 * LeftTrackModifier switches out `pBase` so removing it requires removing its
   pBase from the stage, rather than the original track's
