@@ -2,12 +2,12 @@
 
 HiGlass (HG) is organized into multiple levels of display.
 
-1. HiGlass Website: The website that you are currently looking at.
-2. HiGlass App: The [page](http://higlass.io/app/) that contains a fullscreen view of HG.
-3. HiGlass Container: The part of the website that shows the actual HG views and tracks.
-4. View: A collection of tracks that share common axes. Views can be linked by zoom.
-5. Track: A region which contains plotted data. This can range from lines, gene annotations and axes on 1D tracks to heatmaps and annotations on 2D tracks.
-6. Series: A set of data which is plotted in a track. Multiple series can be displayed in a single track. Each series requires a track in order to be displayed. A track cannot exist without any series.
+1. **Website**: The website that you are currently looking at.
+2. **App**: The [page](http://higlass.io/app/) that contains a fullscreen view of HG.
+3. **Container**: The part of the website that shows the actual HG views and tracks.
+4. **View**: A collection of tracks that share common axes. Views can be linked by zoom.
+5. **Track**: A region which contains plotted data. This can range from lines, gene annotations and axes on 1D tracks to heatmaps and annotations on 2D tracks.
+6. **Series**: A set of data which is plotted in a track. Multiple series can be displayed in a single track. Each series requires a track in order to be displayed. A track cannot exist without any series.
 
 
 #### Adding a new track
