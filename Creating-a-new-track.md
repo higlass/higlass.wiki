@@ -3,13 +3,15 @@
 1.  Create a new section in `views` in `app/scripts/MultiViewContainer`:
 
 
+```
                     {
                         'uid': slugid.nice(), 
                         type:'horizontal-gene-annotations',
                         height: 40,
-                      tilesetUid: 'dd',
-                      server: usedServer 
+                        tilesetUid: 'dd',
+                        server: usedServer 
                     }
+```
 
 2. Open `app/scripts/config.js` and add an entry for the new track type:
 
