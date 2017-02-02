@@ -30,21 +30,29 @@
 
 3. Copy the closest existing track in app/scripts/*Track.js and rename it to what you want it called
 
-    cp app/scripts/HorizontalLine1DPixiTrack.js app/scripts/HorizontalGeneAnnotationsTrack.js
+```bash
+cp app/scripts/HorizontalLine1DPixiTrack.js \
+    app/scripts/HorizontalGeneAnnotationsTrack.js
+```
 
 4. Open the new track and change its class name:
 
-    export class HorizontalGeneAnnotationsTrack extends HorizontalTiled1DPixiTrack {
+```javascript
+export class HorizontalGeneAnnotationsTrack extends HorizontalTiled1DPixiTrack {
+```
 
 5. Open `app/scripts/TrackRenderer.js` and import the new track:
 
-    import {HorizontalGeneAnnotationsTrack} from './HorizontalGeneAnnotationsTrack.js';
+```javascript
+import {HorizontalGeneAnnotationsTrack} from './HorizontalGeneAnnotationsTrack.js';
+```
 
-Add instantiate the new track.
+Add instantiate the new track (in `createTrackObject`).
 
-    case 'horizontal-gene-annotations':
-        return new HorizontalGeneAnnotationsTrack(this.props.pixiStage, track.server, track.tilesetUid)
-
+```javascript
+case 'horizontal-gene-annotations':
+    return new HorizontalGeneAnnotationsTrack(this.props.pixiStage, track.server, track.tilesetUid)
+```
 6. Go back to the track and fill in the appropriate methods
 
 7. Add the new datatype to the horizontal-1d-tiles track if you want to be able to view its tiles.
