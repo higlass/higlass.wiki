@@ -132,17 +132,17 @@ redrawn.
 
 There are two ways to draw the visible data:
 
-1.  Draw each individual tile:
+*  Draw each individual tile:
 
 Example: HeatmapTiledPlot: Each tile can be drawn completely independently
 of every other one. 
 
-2. Adjacent tiles required:
+* Adjacent tiles required:
 
 Example: HorizontalLine1DPixiTrack.js: To connect the lines between adjacent
 tiles, we need a draw method that looks at the adjacent tiles.
 
-3.  Draw all the tiles at once
+*  Draw all the tiles at once
 
 Example: CNVIntervalTrack: We need to have all of the intervals that are visible ready 
 so that we can create a layout where all the elements are considered and there's no 
