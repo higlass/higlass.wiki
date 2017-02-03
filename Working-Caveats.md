@@ -1,4 +1,4 @@
-#### Gene annotations
+## Gene annotations
 
 How do we display gene annotations? Each gene can have multiple isoforms (combinations of exons and introns). These isoforms can overlap or they can be located on distant regions (even different chromosomes).
 
