@@ -20,6 +20,5 @@ chr5    180794287       180795226       OR4F16  2       +       NM_001005277    
 
 We want to display an overview of all known exons but we don't want our genes to extend across chromosomes. To resolve this, we show all overlapping sets of exons as single entities. Genes with annotations that are far away from each other and don't overlap will be displayed separately.
 
-Links:
--------
-[Developer documentation (clodius)](https://github.com/hms-dbmi/clodius/wiki/Gene-annotations)
+##Links:
+* The [developer documentation (clodius)](https://github.com/hms-dbmi/clodius/wiki/Gene-annotations) describes how we generate our gene annotations starting from GenBank and UCSC Genome Browser data.
