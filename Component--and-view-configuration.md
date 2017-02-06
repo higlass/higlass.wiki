@@ -5,7 +5,7 @@ export const testViewConfig = {
   "editable": true,
   "zoomFixed": false,
   "trackSourceServers": [
-      higlass.io/api/v1
+      "higlass.io/api/v1"
   ],
   "exportViewUrl": "higlass.io/api/v1/viewconfs/",
   "views": [
@@ -15,7 +15,7 @@ export const testViewConfig = {
             0,
             3000000000
       ],
-      "autocompleteSource": remoteServer + "/suggest/?d=OHJakQICQD6gTD7skx4EWA&",
+      "autocompleteSource": "higlass.io/api/v1/suggest/?d=OHJakQICQD6gTD7skx4EWA&",
       "genomePositionSearchBoxVisible": true,
       "chromInfoPath": "//s3.amazonaws.com/pkerp/data/hg19/chromSizes.tsv",
       "tracks": {
@@ -64,7 +64,7 @@ export const testViewConfig = {
             "height": 200,
             "contents": [
               {
-                "server": "higlass.io/api/v1,
+                "server": "higlass.io/api/v1",
                 "tilesetUid": "CQMd6V_cRw6iCI_-Unl3PQ",
                 "type": "heatmap",
                 "position": "center",
