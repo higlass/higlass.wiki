@@ -5,9 +5,9 @@ export const testViewConfig = {
   "editable": true,
   "zoomFixed": false,
   "trackSourceServers": [
-      remoteServer
+      higlass.io/api/v1
   ],
-  "exportViewUrl": remoteServer + "/viewconfs/",
+  "exportViewUrl": "higlass.io/api/v1/viewconfs/",
   "views": [
     {
       "uid": "aa",
@@ -42,7 +42,7 @@ export const testViewConfig = {
             "type": "vertical-gene-annotations",
             "width": 60,
             "tilesetUid": "OHJakQICQD6gTD7skx4EWA",
-            "server": remoteServer,
+            "server": "higlass.io/api/v1",
             "position": "left",
             "name": "Gene Annotations",
             "options": {
@@ -63,9 +63,8 @@ export const testViewConfig = {
             "type": "combined",
             "height": 200,
             "contents": [
-                /*
               {
-                "server": remoteServer,
+                "server": "higlass.io/api/v1,
                 "tilesetUid": "CQMd6V_cRw6iCI_-Unl3PQ",
                 "type": "heatmap",
                 "position": "center",
@@ -80,7 +79,6 @@ export const testViewConfig = {
                 }
               }
               ,
-              */
               {
                   'type': '2d-chromosome-grid',
                   'position': 'center',
