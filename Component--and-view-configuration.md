@@ -24,7 +24,7 @@ export const testViewConfig = {
             "type": "horizontal-gene-annotations",
             "height": 60,
             "tilesetUid": "OHJakQICQD6gTD7skx4EWA",
-            "server": remoteServer,
+            "server": "higlass.io/api/v1",
             "position": "top",
             "uid": "OHJakQICQD6gTD7skx4EWA",
             "name": "Gene Annotations",
@@ -80,9 +80,9 @@ export const testViewConfig = {
               }
               ,
               {
-                  'type': '2d-chromosome-grid',
-                  'position': 'center',
-                  'chromInfoPath': "//s3.amazonaws.com/pkerp/data/hg19/chromSizes.tsv",
+                  "type": "2d-chromosome-grid",
+                  "position": "center",
+                  "chromInfoPath": "//s3.amazonaws.com/pkerp/data/hg19/chromSizes.tsv",
               }
 
             ],
