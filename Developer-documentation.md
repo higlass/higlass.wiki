@@ -1,4 +1,4 @@
-### Creating a new track
+## Creating a new track
 
 * Create a new section in `views` in `app/scripts/MultiViewContainer`:
 
