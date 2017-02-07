@@ -22,6 +22,8 @@ A common use case is to limit the resolution of the data which is visible. While
 ![image](https://cloud.githubusercontent.com/assets/2143629/22714252/a1cc0576-ed59-11e6-9a23-bfaba4ab8c62.png)
 </a>
 
+This option can be found under the `Configure Series -> Zoom limit` menu:
 
+![image](https://cloud.githubusercontent.com/assets/2143629/22714489/b558ae2c-ed5a-11e6-9a6a-17c2e9c9d7ad.png)
 
 
