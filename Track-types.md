@@ -1,5 +1,25 @@
-## Chromosome grid
+## Heatmap
 
+<img src="https://cloud.githubusercontent.com/assets/2143629/22694089/c81ed51e-ed13-11e6-959b-44748560a142.png" width="250px" align="right"/>
+
+The heatmap is one of the central plot types in HiGlass. It depicts matrices by coloring each cell according to its value. Data is pulled in remotely from a server and rendered client-side. This configuration gives us the opportunity to dynamically change how the data is displayed by changing it's scaling and color mapping.
+
+**Example configuration**
+
+```json
+  {
+    "server": "/api/v1",
+    "tilesetUid": "CQMd6V_cRw6iCI_-Unl3PQ",
+    "type": "heatmap",
+    "position": "center",
+    "options": {
+      "colorRange": [ "#FFFFFF", "#F8E71C", "#F5A623", "#D0021B"],
+      "maxZoom": null
+    }
+  }
+```
+
+## Chromosome grid
 
 <img src="https://cloud.githubusercontent.com/assets/2143629/22594393/e7a73226-e9f0-11e6-898e-f2bb67accdb7.png" width="300px" align="right"/>
 
@@ -24,6 +44,28 @@ chr3	198022430
 ...
 ```
 
+
+## Chromosome axis
+
+![image](https://cloud.githubusercontent.com/assets/2143629/22693935/45397280-ed13-11e6-84b9-aaf784602258.png)
+
+The chromosome axis shows the current position within a given chromosome. When zoomed out far enough, the numbers disappear showing only the chromosome names.
+
+![image](https://cloud.githubusercontent.com/assets/2143629/22693761/9bb4aafe-ed12-11e6-85f4-103864003f3c.png)
+
+Because different genome builds have different chromosomes, the chromosome axis requires a list of chromosome sizes to function properly.
+
+**Example configuration**
+
+```json
+  {
+    "chromInfoPath": "//s3.amazonaws.com/pkerp/data/hg19/chromSizes.tsv",
+    "type": "vertical-chromosome-labels",
+    "position": "top",
+    "name": "Chromosome Labels (hg19)"
+  }
+```
+
 ## Gene annotations
 
 ![image](https://cloud.githubusercontent.com/assets/2143629/22693253/7bd25774-ed10-11e6-8927-e8134c2e6f9e.png)
@@ -46,25 +88,4 @@ Annotations are tiled and require a server and tilesetUid. The `labelPosition` o
         "labelPosition": "bottomRight"
     }
   }
-```
-
-## Chromosome axis
-
-![image](https://cloud.githubusercontent.com/assets/2143629/22693935/45397280-ed13-11e6-84b9-aaf784602258.png)
-
-The chromosome axis shows the current position within a given chromosome. When zoomed out far enough, the numbers disappear showing only the chromosome names.
-
-![image](https://cloud.githubusercontent.com/assets/2143629/22693761/9bb4aafe-ed12-11e6-85f4-103864003f3c.png)
-
-Because different genome builds have different chromosomes, the chromosome axis requires a list of chromosome sizes to function properly.
-
-**Example configuration**
-
-```json
-  {
-    "chromInfoPath": "//s3.amazonaws.com/pkerp/data/hg19/chromSizes.tsv",
-    "type": "vertical-chromosome-labels",
-    "position": "top",
-    "name": "Chromosome Labels (hg19)"
-  }
-```
+``` 
