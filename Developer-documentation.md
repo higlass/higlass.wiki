@@ -4,27 +4,27 @@
 
 
 ```
-                    {
-                        'uid': slugid.nice(), 
-                        type:'horizontal-gene-annotations',
-                        height: 40,
-                        tilesetUid: 'dd',
-                        server: usedServer 
-                    }
+{
+    'uid': slugid.nice(), 
+    type:'horizontal-gene-annotations',
+    height: 40,
+    tilesetUid: 'dd',
+    server: usedServer 
+}
 ```
 
 * Open `app/scripts/config.js` and add an entry for the new track type:
     - If you don't have a thumbnail for this track (which you should!), make it null
 
 ```
-    {
-        type: 'horizontal-gene-annotations',
-        datatype: ['gene-annotations'],
-        local: false,
-        orientation: '1d-horizontal',
-        name: 'Gene Annotations',
-        thumbnail: null
-    },
+{
+    type: 'horizontal-gene-annotations',
+    datatype: ['gene-annotations'],
+    local: false,
+    orientation: '1d-horizontal',
+    name: 'Gene Annotations',
+    thumbnail: null
+}
 ```
 
 * Copy the closest existing track in app/scripts/*Track.js and rename it to what you want it called
@@ -57,8 +57,8 @@ case 'horizontal-gene-annotations':
 * Add the new datatype to the horizontal-1d-tiles track if you want to be able to view its tiles.
 
 ```
-        type: 'horizontal-1d-tiles',
-        datatype: ['vector', 'stacked-interval', 'gene-annotation'],
+type: 'horizontal-1d-tiles',
+datatype: ['vector', 'stacked-interval', 'gene-annotation'],
 ```
 
 #### Scales
