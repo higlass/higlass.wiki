@@ -64,7 +64,28 @@ Another method of aggregating data is by picking out entries from a dataset acco
 
 #### Gene Annotations
 
-To display every gene label in the genome on one monitor is impossible. The labels would overlap. By prioritizing some labels over others and selectively hiding those with lower priority, we can maintain a nearly constant number of non-overlapping labels at any resolution.
+To display every gene label in the genome on one monitor is impossible. The labels would overlap. By prioritizing some labels over others and selectively hiding those with lower priority, we can maintain a nearly constant number of non-overlapping labels at any resolution. To do this, we first declare that we will *attempt* to display no more than 100 gene labels in any 1024 pixel region. We then aggregate adjacent regions by taking the 100 most 'important' entries from the union of the genes in the two regions. This can be illustrated using a simple example where we begin with a list of prioritized regions
+
+| region start | region end | gene | priority |
+|--------------|------------|------|----------|
+| 1            | 1          | A    | 9        |
+| 2            | 2          | B    | 2        |
+| 3            | 3          | C    | 6        |
+| 4            | 4          | D    | 13       |
+
+and aggregate them such that no single region has more than one gene in it:
+
+| region start | region end | gene | priority |
+|--------------|------------|------|----------|
+| 1            | 2          | A    | 9        |
+| 3            | 4          | D    | 13       |
+
+And once more for completeness:
+
+
+| region start | region end | gene | priority |
+|--------------|------------|------|----------|
+| 1            | 4          | D    | 13       |
 
 #### TAD calls
 
