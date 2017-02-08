@@ -26,4 +26,16 @@ This option can be found under the `Configure Series -> Zoom limit` menu:
 
 ![image](https://cloud.githubusercontent.com/assets/2143629/22714489/b558ae2c-ed5a-11e6-9a6a-17c2e9c9d7ad.png)
 
+## Axes
+
+Axes can be added to `horizontal-line` and `vertical-line` track types. 
+
+![image](https://cloud.githubusercontent.com/assets/2143629/22760340/11859e0c-ee24-11e6-8167-79c0cac6d531.png)
+
+Selecting `left` or `right` (`top` or `bottom` on `vertical-line` tracks), places the axis in the selected position:
+
+![image](https://cloud.githubusercontent.com/assets/2143629/22760386/3f314e46-ee24-11e6-8b69-f886c551c127.png)
+
+
+
 
