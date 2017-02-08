@@ -105,3 +105,19 @@ Annotations are tiled and require a server and tilesetUid. The `labelPosition` o
     }
   }
 ``` 
+
+## Horizontal Line
+
+![image](https://cloud.githubusercontent.com/assets/2143629/22760024/ba89ebfe-ee22-11e6-881c-a2a9c2efadfe.png)
+
+Horizontal lines tracks display 1D tiled data.
+
+** Example configuration **
+
+```
+  {
+    "server": "http://higlass.io/api/v1",
+    "tilesetUid": "b6qFe7fOSnaX-YkP2kzN1w",
+    "type": "horizontal-line",
+  }
+```
