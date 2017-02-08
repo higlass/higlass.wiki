@@ -1,1 +1,60 @@
-To display large datasets, HiGlass relies on aggregation and tiling to only fetch the necessary regions.
+## Motivation
+
+To display large datasets, HiGlass relies on aggregation and tiling to fetch only the visible region at any given time. A high-resolution (1Kb) genomic contact map will be matrix of roughly 3M rows and 3M columns. While the sparsity of the matrix implies that the majority of the cells in the matrix will be unpopulated, these cells still need to be rendered. Assuming one pixel per column, a monitor would need to be approximately two and a half football fields long to display it in its entirety. To fit the entire matrix in a single monitor, we need to aggregate data so that we are displaying multiple rows and column on each pixel.
+
+## Aggregation
+
+Aggregation is the process of reducing larger datasets to smaller ones for the purposes of displaying more data than can fit on the screen at once. While there are a multitude of ways to aggregate large datasets, we make significant use of summation and prioritization for numerical and categorical data, respectively. The following sections will provide examples for how we use aggregation to reduce the size of larger datasets.
+
+### Summation
+
+Aggregation by summation is simply aggregation of adjacent elements by summing their values. This can be generalized to any n-dimensional data set, but we only employ it for matrices and vectors.
+
+### Contact matrices
+
+In the case of contact matrices, this is easily accomplished by summing adjacent cells. Consider the following matrix:
+
+<table>
+<tr><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+<tr><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+<tr><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+<tr><td>13</td><td>14</td><td>15</td><td>16</td></tr>
+</table>
+
+We can perform a round of aggregation, summing each block of four cells into one:
+
+<table>
+<tr><td>14</td><td>22</td></tr>
+<tr><td>46</td><td>54</td></tr>
+</table>
+
+From this state, we could perform one more round of aggregation and end up with a matrix with just one entry which is simply the sum of all the values of our original matrix.
+
+<table>
+<tr><td>136</td></tr>
+</table>
+
+This procedure is an example of how we can lower the resolution of our matrix so that it can be displayed using fewer pixels.
+
+### Vectors
+
+Similar to matrices, vectors can also be reduced by summation. The vector
+
+<table>
+<tr><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+</table>
+
+reduces to 
+
+<table>
+<tr><td>3</td><td>7</td></tr>
+</table>
+
+and can be further reduced to
+
+<table>
+<tr><td>10</td></tr>
+</table>
+
+While summation is neither the only way nor, perhaps, the best way to reduce large matrices and vectors, we find that it not only serves our purposes but meshes smoothly with the notion of binning in the creation of contact matrices. A contact matrix that starts out at 1Kb resolution becomes a matrix at 2Kb resolution after one round of aggregation. After 14 rounds of aggregation, an entire 1Kb matrix can fit into a 256x256 pixel image.
+
