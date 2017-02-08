@@ -10,7 +10,7 @@ Aggregation is the process of reducing larger datasets to smaller ones for the p
 
 Aggregation by summation is simply aggregation of adjacent elements by summing their values. This can be generalized to any n-dimensional data set, but we only employ it for matrices and vectors.
 
-### Contact matrices
+#### Contact matrices
 
 In the case of contact matrices, this is easily accomplished by summing adjacent cells. Consider the following matrix:
 
@@ -36,7 +36,7 @@ From this state, we could perform one more round of aggregation and end up with 
 
 This procedure is an example of how we can lower the resolution of our matrix so that it can be displayed using fewer pixels.
 
-### Vectors
+#### Vectors
 
 Similar to matrices, vectors can also be reduced by summation. The vector
 
@@ -56,5 +56,16 @@ and can be further reduced to
 <tr><td>10</td></tr>
 </table>
 
-While summation is neither the only way nor, perhaps, the best way to reduce large matrices and vectors, we find that it not only serves our purposes but meshes smoothly with the notion of binning in the creation of contact matrices. A contact matrix that starts out at 1Kb resolution becomes a matrix at 2Kb resolution after one round of aggregation. After 14 rounds of aggregation, an entire 1Kb matrix can fit into a 256x256 pixel image.
+While summation is neither the only way nor, perhaps, the best way to reduce large matrices and vectors, we find that it not only serves our purposes but meshes smoothly with the notion of binning in the creation of contact matrices. A contact matrix that starts out at 1Kb resolution becomes a matrix at 2Kb resolution after one round of aggregation. After 14 rounds of aggregation, an entire 1Kb resolution human contact matrix can fit into a 256x256 pixel image (3.2e9 < 256 * 2 ** 14 * 1000). The resolution of the data at this level of aggregation is 1Kbp * 2 ** 14 = 16384 Kbp per pixel (or bin).
+
+### Prioritization
+
+Another method of aggregating data is by picking out entries from a dataset according to some importance function. This is commonly found in maps. Showing every village on an overview of the world would be useless because all of the labels would overlap. Showing every village when only a county is displayed, however, makes more sense. As the size of the area increases, labels are selectively hidden to show features with a higher priority (often population or area, in the case of maps). The same holds true for gene annotations and other genomic features.
+
+#### Gene Annotations
+
+To display every gene label in the genome on one monitor is impossible. The labels would overlap. By prioritizing some labels over others and selectively hiding those with lower priority, we can maintain a nearly constant number of non-overlapping labels at any resolution.
+
+#### TAD calls
+
 
