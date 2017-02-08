@@ -1,0 +1,1 @@
+To display large datasets, HiGlass relies on aggregation and tiling to only fetch the necessary regions.
