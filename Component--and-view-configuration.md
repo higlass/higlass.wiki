@@ -1,7 +1,7 @@
-Components and views are configured by means of a JSON object:
+Components and views are configured by means of a JSON object. This **view config** object stores all of the information necessary to recreate all of the present in a higlass component. It is provided here as a reference.
 
 ```json
-export const testViewConfig = {
+{
   "editable": true,
   "zoomFixed": false,
   "trackSourceServers": [
