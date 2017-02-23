@@ -168,9 +168,9 @@ Annotations are tiled and require a server and tilesetUid. The `labelPosition` o
 
 ![image](https://cloud.githubusercontent.com/assets/2143629/22760024/ba89ebfe-ee22-11e6-881c-a2a9c2efadfe.png)
 
-Horizontal lines tracks display 1D tiled data. They can be adorned with an axis using the `axisPositionLeft` option. The default value is `right`, but can be set to `null` or `hidden` if no axis is desired.
+Horizontal lines tracks display 1D tiled data. They can be adorned with an axis using the `axisPositionHorizontal` option. The default value is `right`, but can be set to `null` or `hidden` if no axis is desired. For vertical line axes use the `axisPositionVertical` option with available options `top`, `bottom` and `hidden`.
 
-**Example configuration**
+**Example configuration (horizontal line)**
 
 ```
    {
@@ -179,6 +179,20 @@ Horizontal lines tracks display 1D tiled data. They can be adorned with an axis 
     "type": "horizontal-line",
     "options": {
         "axisPositionHorizontal": "left"
+    }
+  }
+```
+
+**Example configuration (vertical line)**
+
+
+```
+   {
+    "server": "http://higlass.io/api/v1",
+    "tilesetUid": "b6qFe7fOSnaX-YkP2kzN1w",
+    "type": "vertical-line",
+    "options": {
+        "axisPositionVertical": "right"
     }
   }
 ```
