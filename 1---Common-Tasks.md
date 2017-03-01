@@ -68,5 +68,37 @@ Track labels display the name of the dataset being displayed. Beware that having
 
 ![feb-01-2017 10-54-03](https://cloud.githubusercontent.com/assets/2143629/22514282/cd5a4078-e86c-11e6-86f3-2ee7adb43240.gif)
 
+#### Adding horizontal heatmap tracks
+
+Click the 'plus' icon in the upper right corner:
+
+![image](https://cloud.githubusercontent.com/assets/2143629/23464370/c33ecd28-fe62-11e6-8e78-186c939f2625.png)
+
+Pick the location where you want it displayed:
+
+![image](https://cloud.githubusercontent.com/assets/2143629/23464374/c5c29e4e-fe62-11e6-9352-f6ca1622e7ff.png)
+
+Pick a dataset:
+
+![image](https://cloud.githubusercontent.com/assets/2143629/23464377/c85ef4f4-fe62-11e6-9308-f2c867ff8e05.png)
+
+Pick the way you want to display it (for a heatmap in the 'top' position, there's currently only one option: 'horizontal-heatmap')
+
+![image](https://cloud.githubusercontent.com/assets/2143629/23464385/cba28ebe-fe62-11e6-86c7-32c49e3b68a2.png)
+
+After clicking 'submit', you should see the new dataset:
+
+![image](https://cloud.githubusercontent.com/assets/2143629/23464544/6dfade96-fe63-11e6-887b-cb472beab03f.png)
+
+You can then flip it by changing its configuration using the little 'cog' icon that appears in the upper right corner when you hover over the track:
+
+![image](https://cloud.githubusercontent.com/assets/2143629/23464390/ce0f0600-fe62-11e6-8b31-29af050fe8d9.png)
+
+And selecting 'Rao et al...' -> 'Configure series' -> 'Flip heatmap' -> 'Yes'
+
+![image](https://cloud.githubusercontent.com/assets/2143629/23464392/d06e91f4-fe62-11e6-9c54-edc7c8696209.png)
+
+To yield an upside down view:
 
 
+![image](https://cloud.githubusercontent.com/assets/2143629/23464401/d892995c-fe62-11e6-937b-b2b9143d74ba.png)
