@@ -20,7 +20,7 @@ HiGlass (HG) is organized into multiple levels of display.
 
 ### Adding a new track
 
-The most elementary task in HiGlass is adding a track. This can be done by clicking on the '+' sign of the view header and selecting a location where to add the new track. The list of available tracks is pulled from our server and filtered according to which datatypes can be displayed in this location. Generally, 1D data (e.g. from bigWig files) can be displayed on horizontal and vertical tracks while 2D data (heatmaps from cooler files) can be displayed in the center.
+The most elementary task in HiGlass is adding a track. This can be done by clicking on the '+' sign of the view header and selecting where to add the new track. The list of available tracks is pulled from our server and filtered according to which datatypes can be displayed in this location. 2D data (heatmaps from cooler files) may be displayed either in the center, or on the edge tracks, where only the region near the diagonal will be shown. 1D data (e.g. from bigWig files) is limited to the edge tracks.
 
 Each dataset can often be displayed in multiple ways. A 2D dataset can be displayed as a heatmap or as a rendering of the tiles which it is retrieved as. 1D datasets can [currently] be displayed as lines or as tile outlines. Gene annotations can be displayed as exon-intron plots or as tile ids. 
 
@@ -40,16 +40,15 @@ New views can be created by copying existing views. They can then be edited to d
 
 ### Replacing tracks
 
-A common task is to replace an existing track with another. This can be accomplished by either first closing the original track and then adding a new one in its place or simply selecting `Replace track` from a track's configuration menu:
+A common task is to replace an existing track with a new track. This can be accomplished by either first closing the original track and then adding a new one in its place or simply selecting `Replace track` from a track's configuration menu:
 
 ![feb-01-2017 10-51-30](https://cloud.githubusercontent.com/assets/2143629/22514162/6b63c92a-e86c-11e6-89fd-2ff31eb97ec2.gif)
 
 ### Changing the heatmap's colormap
 
-The colormap for contact matrices can be changed from the 'track config' menu at the upper right corner of the heatmap. From there one can select from a number of preset color maps (`afmhot`, `hot`, `jet` ...):
+The colormap for contact matrices can be changed from the 'track config' menu at the upper right corner of the heatmap. From there you can select from a number of preset color maps (`afmhot`, `hot`, `jet` ...):
 
-<img src="https://cloud.githubusercontent.com/assets/2143629/22408716/5fb7338c-e64b-11e6-9e6f-e4699c8c5288.png"
-     width="500px" />
+![feb-01-2017 10-52-23](https://cloud.githubusercontent.com/assets/2143629/22514199/8c6a0c38-e86c-11e6-80bf-1d1bf377ac66.gif)
 
 These presets roughly correspond to the some of the examples available from [`matplotlib`](http://matplotlib.org/examples/color/colormaps_reference.html) and are defined in the file `app/scripts/config.js`. 
 
@@ -58,13 +57,9 @@ Custom color map values can also be set by selecting 'Custom ...':
 <img src="https://cloud.githubusercontent.com/assets/2143629/22408898/f737494c-e64e-11e6-8962-74306827541c.png"
     width="200px" />
 
-There are also a number of preset colormaps that can be selected:
-
-![feb-01-2017 10-52-23](https://cloud.githubusercontent.com/assets/2143629/22514199/8c6a0c38-e86c-11e6-80bf-1d1bf377ac66.gif)
-
 ### Adding track labels
 
-Track labels display the name of the dataset being displayed. Beware that having multiple series will lead to overlapping labels at the moment. This will be fixed in future releases.
+Track labels display the name of the dataset being displayed. Note that at the moment having multiple series will lead to overlapping labels. This will be fixed in future releases.
 
 ![feb-01-2017 10-54-03](https://cloud.githubusercontent.com/assets/2143629/22514282/cd5a4078-e86c-11e6-86f3-2ee7adb43240.gif)
 
