@@ -42,7 +42,7 @@ Taking the location from a different view sets the center of this view (along bo
 Taking the location and zoom from a different view centers and zooms this view on the same location (e.g. same center point) as the target view.
 
 
-## View scale linking
+## View linking
 
 <img src="https://cloud.githubusercontent.com/assets/2143629/22770750/ccc72e4c-ee60-11e6-9e75-d519b102cf79.png"
 width="250px" align="right" />
