@@ -21,7 +21,7 @@ Cross view operations involve transferring or linking parameters (such as scalin
 <img src="https://cloud.githubusercontent.com/assets/2143629/22771068/942f25d8-ee62-11e6-9cf4-6f252a2b2c6b.png" 
 width="600px"/>
 
-## View scale synchronization
+## View synchronization
 
 While scales between views are generally independent, it is possible to take to transfer the scales of one view onto another. 
 
