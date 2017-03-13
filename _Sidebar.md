@@ -1,3 +1,11 @@
+**[Common Tasks (how to)](Common-Tasks)**
+* [Adding a new track](Common-Tasks#adding-a-new-tracks)
+* [Resizing a view](Common-Tasks#resizing-a-view)
+* [Adding and removing views](Common-Tasks#adding-and-removing-views)
+* [Replacing Tracks](Common-Tasks#replacing-tracks)
+* [Changing a Heatmap's Colormap](Common-Tasks#changing-the-heatmaps-colormap)
+* [Adding track labels](Common-Tasks#adding-track-labels)
+
 **[View Operations](View-operations)**
 * [Adding new views](View-Operations#adding-new-views)
 * [Closing views](View-Operations#closing-views)
@@ -13,3 +21,8 @@
 * [Gene Annotations](Track-types#gene-annotations)
 * [Line](Track-types#line-tracks)
 * [Viewport Projection](Track-types#viewport-projection)
+
+**Developer Documentation**
+* [Displaying Gene Annotations](Gene-Annotations)
+* [Example View Configuration File](View-config-file)
+* [Tiles and Tiling](Tiles-and-tiling)
