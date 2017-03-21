@@ -7,8 +7,8 @@
 * [Adding a new track](Common-Tasks#adding-a-new-tracks)
 * [Resizing a view](Common-Tasks#resizing-a-view)
 * [Adding and removing views](Common-Tasks#adding-and-removing-views)
-* [Replacing Tracks](Common-Tasks#replacing-tracks)
-* [Changing a Heatmap's Colormap](Common-Tasks#changing-the-heatmaps-colormap)
+* [Replacing tracks](Common-Tasks#replacing-tracks)
+* [Changing a heatmap's colormap](Common-Tasks#changing-a-heatmaps-colormap)
 * [Adding track labels](Common-Tasks#adding-track-labels)
 
 **[View Operations](View-operations)**
