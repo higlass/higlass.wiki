@@ -44,7 +44,7 @@ A common task is to replace an existing track with a new track. This can be acco
 
 ![feb-01-2017 10-51-30](https://cloud.githubusercontent.com/assets/2143629/22514162/6b63c92a-e86c-11e6-89fd-2ff31eb97ec2.gif)
 
-### Changing the heatmap's colormap
+### Changing a heatmap's colormap
 
 The colormap for contact matrices can be changed from the 'track config' menu at the upper right corner of the heatmap. From there you can select from a number of preset color maps (`afmhot`, `hot`, `jet` ...):
 
