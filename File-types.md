@@ -8,7 +8,11 @@ Regular cooler files can be turned into multires files using the `cooler coarseg
 
 ## Hitile files
 
-Hitile files sore 1D genomic data at multiple resolutions using the HDF5 format. At the root level, attributes define metadata about the file. This is perhaps best explained with a chunk of code:
+Hitile files sore 1D genomic data at multiple resolutions using the HDF5 format. They are created using the [clodius](https://github.com/hms-dbmi/clodius) package. See the [BigWig section](wiki#bigwig-files) of the processing and importing data section of the wiki for information about creating `hitile` files.
+
+### Contents
+
+At the root level, attributes define metadata about the file. This is perhaps best explained with a chunk of code:
 
 ```python
     import h5py
@@ -28,3 +32,13 @@ Hitile files sore 1D genomic data at multiple resolutions using the HDF5 format.
                                             # the maximum width of a tileset with this tile size and maximum zoom
 ```
 
+Internally, the data is stored at each `zoom-step`'th zoom level as one long array. 
+
+### Size
+
+Because HDF5 compresses data when storing it, `hitile` files end up being smaller than their bigWig counterparts.
+
+| File                                                                                                                                                      | BigWig size | HiTile size |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|-------------|
+| [wgEncodeSydhTfbsA549CtcfbIggrabSig](http://hgdownload.cse.ucsc.edu/goldenpath/hg19/encodeDCC/wgEncodeSydhTfbs/wgEncodeSydhTfbsA549CtcfbIggrabSig.bigWig) | 595M        | 166M        |
+| [E116-H3K4me2.fc.signal](http://egg2.wustl.edu/roadmap/data/byFileType/signal/consolidated/macs2signal/foldChange/E116-H3K4me2.fc.signal.bigwig)          |             |             |
