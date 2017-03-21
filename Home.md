@@ -28,7 +28,7 @@ docker run --detach \
            gehlenborglab/higlass
 ```
 
-## Tiling data
+## Processing and importing data
 
 Large datasets need to be converted to multiple resolutions so that they can be [tiled and displayed](Tiles-and-tiling) using higlass. Unfortunately, due to the variety of data types available there are different procedures for different starting file types.
 
@@ -44,5 +44,9 @@ cooler coarsegrain matrix.cool
 This command will convert `matrix.cool` into a multires file and store the result as `matrix.multires.cool`. This can then be loaded into higlass:
 
 ```
-docker exec higlass-container python higlass-server/manage.py ingest_tileset --filename /tmp/matrix.multires.cool --filetype cooler --datatype matrix
+docker exec higlass-container python higlass-server/manage.py \
+  ingest_tileset \
+  --filename /tmp/matrix.multires.cool \
+  --filetype cooler \
+  --datatype matrix
 ```
