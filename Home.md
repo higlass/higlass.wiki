@@ -48,5 +48,28 @@ docker exec higlass-container python higlass-server/manage.py \
   ingest_tileset \
   --filename /tmp/matrix.multires.cool \
   --filetype cooler \
+  --coordSystem hg19 \
+  --coordSystem2 hg19 \
   --datatype matrix
+```
+
+### BigWig Files
+
+[BigWig files](https://genome.ucsc.edu/goldenpath/help/bigWig.html) need to be processed using the [clodius](https://github.com/hms-dbmi/clodius) package before they can be displayed in higlass:
+
+```
+pip install clodius
+clodius aggregate bigwig file.bigwig
+```
+
+This will convert `file.bigwig` into a higlass-legible file. If no filename is specified using the `--output-file` option, the original extension is replaced with `.hitile`. This `hitile` file can then be loaded into higlass:
+
+```
+docker exec higlass-container python higlass-server/manage.py \
+  ingest_tileset \
+  --filename /tmp/file.hitile \
+  --filetype hitile \
+  --datatype vector \
+  --coordSystem hg19 \
+  --name "Some 1D genomic data"
 ```
