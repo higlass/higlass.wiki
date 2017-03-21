@@ -27,5 +27,5 @@ We want to display an overview of all known exons but we don't want our genes to
 81399   180794287       180795226       OR4F16  2       +       union_81399     81399   protein-coding  olfactory receptor family 4 subfamily F member 16       180794287       180795226       180794287       180795226
 ```
 
-##Links:
+## Links
 * The [developer documentation (clodius)](https://github.com/hms-dbmi/clodius/wiki/Gene-annotations) describes how we generate our gene annotations starting from GenBank and UCSC Genome Browser data.
