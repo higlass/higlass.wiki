@@ -40,5 +40,6 @@ Because HDF5 compresses data when storing it, `hitile` files end up being smalle
 
 | File                                                                                                                                                      | BigWig size | HiTile size | Conversion time (seconds) |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|-------------|---------------------------|
-| [wgEncodeSydhTfbsA549CtcfbIggrabSig](http://hgdownload.cse.ucsc.edu/goldenpath/hg19/encodeDCC/wgEncodeSydhTfbs/wgEncodeSydhTfbsA549CtcfbIggrabSig.bigWig) | 595M        | 166M        |                           |
+| [wgEncodeSydhTfbsA549CtcfbIggrabSig](http://hgdownload.cse.ucsc.edu/goldenpath/hg19/encodeDCC/wgEncodeSydhTfbs/wgEncodeSydhTfbsA549CtcfbIggrabSig.bigWig) | 595M        | 166M        | 480                       |
 | [E116-H3K4me2.fc.signal](http://egg2.wustl.edu/roadmap/data/byFileType/signal/consolidated/macs2signal/foldChange/E116-H3K4me2.fc.signal.bigwig)          | 203M        | 175M        | 455                       |
+| [E004-H3K79me1.fc.signal](http://egg2.wustl.edu/roadmap/data/byFileType/signal/consolidated/macs2signal/foldChange/E004-H3K79me1.fc.signal.bigwig)        | 710M        | 465M        | 577                       |
