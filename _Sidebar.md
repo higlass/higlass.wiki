@@ -30,6 +30,6 @@
 
 **Developer Documentation**
 * [Tiles and Tiling](Tiles-and-tiling)
-* [File types](File-types)
+* [File types and sizes](File-types)
 * [Example View Config](View-config-file)
 * [Displaying Gene Annotations](Gene-Annotations)
