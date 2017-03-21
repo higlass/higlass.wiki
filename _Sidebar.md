@@ -21,12 +21,12 @@
 **[Track Types](Track-types)**
 * [Rectangular heatmap](Rectangular-heatmap)
 * [Horizontal and vertical heatmaps](Horizontal-and-vertical-heatmaps)
-* [Chromosome Grid](Track-types#chromosome-grid)
-* [Chromosome Axis](Track-types#chromosome-axis)
-* [Regular Axis](Track-types#regular-axis)
-* [Gene Annotations](Track-types#gene-annotations)
-* [Line](Track-types#line-tracks)
-* [Viewport Projection](Track-types#viewport-projection)
+* [Chromosome Axis](Chromosome-axis)
+* [Chromosome Grid](Chromosome-grid)
+* [Regular Axis](Regular-axis)
+* [Gene Annotations](Gene-annotations-track)
+* [Line](Line-tracks)
+* [Viewport Projection](Viewport-projection)
 
 **Developer Documentation**
 * [Tiles and Tiling](Tiles-and-tiling)
