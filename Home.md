@@ -28,3 +28,21 @@ docker run --detach \
            gehlenborglab/higlass
 ```
 
+## Tiling data
+
+Large datasets need to be converted to multiple resolutions so that they can be [tiled and displayed](Tiles-and-tiling) using higlass. Unfortunately, due to the variety of data types available there are different procedures for different starting file types.
+
+### Cooler files
+
+[Cooler files](https://github.com/mirnylab/cooler) store genome contact matrices as [HDF](https://support.hdfgroup.org/HDF5/) files. Normal cooler files store data at one resolution. To support zooming, they need to be converted to multi-resolution cooler files:
+
+```
+pip install cooler
+cooler coarsegrain matrix.cool
+```
+
+This command will convert `matrix.cool` into a multires file and store the result as `matrix.multires.cool`. This can then be loaded into higlass:
+
+```
+docker exec higlass-container python higlass-server/manage.py ingest_tileset --filename /tmp/matrix.multires.cool --filetype cooler --datatype matrix
+```
