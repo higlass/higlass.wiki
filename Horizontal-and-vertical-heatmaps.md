@@ -1,5 +1,3 @@
-# Horizontal and vertical heatmaps
-
 <img src="https://cloud.githubusercontent.com/assets/2143629/22811173/44647e28-ef0b-11e6-8411-89a5f65d7985.png" align="left" width="60px"/>
 
 <img src="https://cloud.githubusercontent.com/assets/2143629/22811107/e0e51a6a-ef0a-11e6-8654-f805c0e82e14.png" height="60px" align="right"/>
