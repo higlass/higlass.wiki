@@ -1,4 +1,4 @@
-**[Common Tasks (how to)](Common-Tasks)**
+**[Common Tasks](Common-Tasks)**
 * [Adding a new track](Common-Tasks#adding-a-new-tracks)
 * [Resizing a view](Common-Tasks#resizing-a-view)
 * [Adding and removing views](Common-Tasks#adding-and-removing-views)
