@@ -38,7 +38,7 @@ Internally, the data is stored at each `zoom-step`'th zoom level as one long arr
 
 Because HDF5 compresses data when storing it, `hitile` files end up being smaller than their bigWig counterparts.
 
-| File                                                                                                                                                      | BigWig size | HiTile size |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|-------------|
-| [wgEncodeSydhTfbsA549CtcfbIggrabSig](http://hgdownload.cse.ucsc.edu/goldenpath/hg19/encodeDCC/wgEncodeSydhTfbs/wgEncodeSydhTfbsA549CtcfbIggrabSig.bigWig) | 595M        | 166M        |
-| [E116-H3K4me2.fc.signal](http://egg2.wustl.edu/roadmap/data/byFileType/signal/consolidated/macs2signal/foldChange/E116-H3K4me2.fc.signal.bigwig)          |             |             |
+| File                                                                                                                                                      | BigWig size | HiTile size | Conversion time (seconds) |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|-------------|---------------------------|
+| [wgEncodeSydhTfbsA549CtcfbIggrabSig](http://hgdownload.cse.ucsc.edu/goldenpath/hg19/encodeDCC/wgEncodeSydhTfbs/wgEncodeSydhTfbsA549CtcfbIggrabSig.bigWig) | 595M        | 166M        |                           |
+| [E116-H3K4me2.fc.signal](http://egg2.wustl.edu/roadmap/data/byFileType/signal/consolidated/macs2signal/foldChange/E116-H3K4me2.fc.signal.bigwig)          | 203M        | 175M        | 455                       |
