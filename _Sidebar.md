@@ -1,6 +1,7 @@
 **[Overview](Home)**
 * [Demo](Home#demo)
 * [Running locally](Home#running-locally)
+* [Importing data](Home#processing-and-importing-data)
 
 **[Common Tasks](Common-Tasks)**
 * [Adding a new track](Common-Tasks#adding-a-new-tracks)
