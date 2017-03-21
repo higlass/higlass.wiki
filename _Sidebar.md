@@ -31,3 +31,4 @@
 * [Displaying Gene Annotations](Gene-Annotations)
 * [Example View Configuration File](View-config-file)
 * [Tiles and Tiling](Tiles-and-tiling)
+* [File types](File-types)
