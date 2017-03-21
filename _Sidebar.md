@@ -28,7 +28,7 @@
 * [Viewport Projection](Track-types#viewport-projection)
 
 **Developer Documentation**
-* [Displaying Gene Annotations](Gene-Annotations)
 * [Tiles and Tiling](Tiles-and-tiling)
 * [File types](File-types)
 * [Example View Config](View-config-file)
+* [Displaying Gene Annotations](Gene-Annotations)
