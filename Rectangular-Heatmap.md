@@ -1,5 +1,3 @@
-# Rectangular Heatmap
-
 <img src="https://cloud.githubusercontent.com/assets/2143629/22694089/c81ed51e-ed13-11e6-959b-44748560a142.png" width="250px" align="right"/>
 
 The rectangular heatmap is one of the central plot types in HiGlass. It depicts matrices by coloring each cell according to its value. Data is pulled in remotely from a server and rendered client-side. This configuration gives us the opportunity to dynamically change how the data is displayed by changing its scaling and color mapping.
