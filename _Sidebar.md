@@ -19,7 +19,8 @@
 * [Syncing and linking](View-Operations#syncing-and-linking-at-the-same-time)
 
 **[Track Types](Track-types)**
-* [Rectangular Heatmap](Rectangular-heatmap)
+* [Rectangular heatmap](Rectangular-heatmap)
+* [Horizontal and vertical heatmaps](Horizontal-and-vertical-heatmaps)
 * [Chromosome Grid](Track-types#chromosome-grid)
 * [Chromosome Axis](Track-types#chromosome-axis)
 * [Regular Axis](Track-types#regular-axis)
