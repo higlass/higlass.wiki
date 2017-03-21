@@ -1,4 +1,7 @@
 **[Overview](Home)**
+* [Demo](Home#demo)
+* [Running locally](Home#running-locally)
+
 **[Common Tasks](Common-Tasks)**
 * [Adding a new track](Common-Tasks#adding-a-new-tracks)
 * [Resizing a view](Common-Tasks#resizing-a-view)
