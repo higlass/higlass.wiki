@@ -1,6 +1,4 @@
-## Gene annotations
-
-How do we display gene annotations? Each gene can have multiple isoforms (combinations of exons and introns). These isoforms can overlap 
+Each gene can have multiple isoforms (combinations of exons and introns). These isoforms can overlap 
 
 ```
 chr4    115519557       115599381       UGT8    25      +       NM_001128174    7368    protein-coding  UDP glycosyltransferase 8       115544036       115597444       115519557,115544034,115585150,115586835,115589240,115597080,    115520130,115544858,115585293,115586912,115589460,115599381,
