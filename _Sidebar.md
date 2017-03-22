@@ -2,9 +2,9 @@
 * [Demo](Home#demo)
 * [Running locally](Home#running-locally)
 * [Importing data](Home#processing-and-importing-data)
-  - Cooler files
-  - BigWig files
-  - Gene annotation files
+  - [Cooler files](Home#cooler-files)
+  - [BigWig files](Home#bigwig-files)
+  - [Gene annotation files](Home#gene-annotation-files)
 
 **[Common Tasks](Common-Tasks)**
 * [Adding a new track](Common-Tasks#adding-a-new-tracks)
