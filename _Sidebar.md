@@ -33,3 +33,4 @@
 * [File types and sizes](File-types)
 * [Example View Config](View-config-file)
 * [Displaying Gene Annotations](Gene-Annotations)
+* [Zoom level vs resolution](Zoom-level-vs-resolution)
