@@ -3,24 +3,24 @@ HiGlass can display data in a variety of different track types.
 <table>
 <tbody>
 <tr>
-<td><img src="https://cloud.githubusercontent.com/assets/2143629/24176191/e66e26e0-0e70-11e7-84fd-e945b95048b7.png" height="50px" /></td>
-<td>Rectangular heatmap</td>
+<td><a href="../Rectangular-heatmap"><img src="https://cloud.githubusercontent.com/assets/2143629/24176191/e66e26e0-0e70-11e7-84fd-e945b95048b7.png" height="50px" /></a></td>
+<td><a href="../Rectangular-heatmap">Rectangular heatmap</a></td>
 </tr>
 
 <tr>
-<td><img src="https://cloud.githubusercontent.com/assets/2143629/24176286/67e87978-0e71-11e7-9441-cdabbf2fc804.png" height="50px" /></td>
-<td>Horizontal and vertical heatmaps</td>
+<td><a href="../Horizontal-and-vertical-heatmaps"><img src="https://cloud.githubusercontent.com/assets/2143629/24176286/67e87978-0e71-11e7-9441-cdabbf2fc804.png" height="50px" /></a></td>
+<td><a href="../Horizontal-and-vertical-heatmaps">Horizontal and vertical heatmaps</a></td>
 </tr>
 
 <tr>
-<td><img src="https://cloud.githubusercontent.com/assets/2143629/24176389/0acb6b8c-0e72-11e7-9396-5e0e7a242d82.png" height="50px" /></td>
-<td>Line</td>
+<td><a href="../Line-tracks"><img src="https://cloud.githubusercontent.com/assets/2143629/24176389/0acb6b8c-0e72-11e7-9396-5e0e7a242d82.png" height="50px" /></a></td>
+<td><a href="../Line-tracks">Line</a></td>
 </tr>
 
 
 <tr>
-<td><img src="https://cloud.githubusercontent.com/assets/2143629/24176445/677221f0-0e72-11e7-81f3-ae29c71c1f6d.png" height="50px" /></td>
-<td>Chromosome grid</td>
+<td><a href="../Chromosome-grid"><img src="https://cloud.githubusercontent.com/assets/2143629/24176445/677221f0-0e72-11e7-81f3-ae29c71c1f6d.png" height="50px" /></a></td>
+<td><a href="../Chromosome-grid">Chromosome grid</a></td>
 </tr>
 
 
