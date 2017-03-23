@@ -2,6 +2,10 @@
 
 Horizontal lines tracks display 1D tiled data as a line. 
 
+### Value scaling
+
+The values in a line are scaled according to the minimum and maximum visible values in the currently visible tiles (the so-called "visible values"). If the default linear scaling is selected, then values are scaled linearly from the minimum to the maximum visible values. If log scaling is selected, then to avoid having to scale values equal to 0, a pseudocount equal to the median of the "visible" values is added to each value and values are scaled from `log(median_value) to log(max_value+median_value)`.
+
 ### Configurable options
 
 #### Label position
