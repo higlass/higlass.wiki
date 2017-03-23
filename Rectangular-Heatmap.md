@@ -4,12 +4,15 @@ The rectangular heatmap is one of the central plot types in HiGlass. It depicts 
 
 <img src="https://cloud.githubusercontent.com/assets/2143629/22811610/d7e8a35c-ef0d-11e6-9f96-ee5409ff6b88.png"  width="450px" align="left"/>
 
+### Value scaling
+
+Values in rectangular histograms are scaled logarithmically.
+
 ### Color map
 
 The color map of the heatmap can be changed through the track configuration options menu. The presets roughly correspond to the some of the examples available from [matplotlib](http://matplotlib.org/examples/color/colormaps_reference.html) and are defined in the file [app/scripts/config.js](https://github.com/hms-dbmi/higlass/blob/develop/app/scripts/config.js). The colors are spaced and interpolated evenly over the range of visible values.
 
 Histogram-based color selection is planned for future releases.
-
 
 **Example configuration**
 
