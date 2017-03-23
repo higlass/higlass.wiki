@@ -12,6 +12,8 @@ The label position indicates where the name of the track will be drawn. The exam
 
 #### Axis position
 
+<img src="https://cloud.githubusercontent.com/assets/2143629/24264923/3ae6aef0-0fd8-11e7-8aa5-495cf5ea7836.png" width="70px" align="left"/>
+
 They can be adorned with an axis using the `axisPositionHorizontal` option. The default value is `right`, but can be set to `null` or `hidden` if no axis is desired. For vertical line axes use the `axisPositionVertical` option with available options `top`, `bottom` and `hidden`.
 
 #### Stroke color
