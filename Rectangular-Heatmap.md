@@ -4,7 +4,7 @@ The rectangular heatmap is one of the central plot types in HiGlass. It depicts 
 
 ### Value scaling
 
-Values in rectangular (and [horizontal and vertical](Horizontal-and-vertical-heatmaps)) heatmaps are scaled logarithmically. Some cells may, however, have values of 0 which make logarithmic scaling impossible. To get around this, we add the minimum non-zero value in the visible area to each value as a pseudocount. The colors used to display these values are then scaled from `log(min_value)` to `log(min_value + max_value)`. 
+Values in rectangular (and [horizontal and vertical](Horizontal-and-vertical-heatmaps)) heatmaps are scaled logarithmically. Some cells may, however, have values of 0 which make logarithmic scaling impossible. To get around this, we add the minimum non-zero value in the visible area to each value as a pseudocount. The colors used to display these values are then scaled from `log(min_value)` to `log(min_value + max_value)`, where `min_value` is the minimum non-zero value in all of the currently visible tiles and `max_value` is the maximum value in all of the currently visible tiles.
 
 <img src="https://cloud.githubusercontent.com/assets/2143629/22811610/d7e8a35c-ef0d-11e6-9f96-ee5409ff6b88.png"  width="450px" align="left"/>
 
