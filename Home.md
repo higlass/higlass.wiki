@@ -34,6 +34,8 @@ Large datasets need to be converted to multiple resolutions so that they can be 
 
 ### Cooler files
 
+<a href="Rectangular-heatmap"><img src="https://cloud.githubusercontent.com/assets/2143629/24176191/e66e26e0-0e70-11e7-84fd-e945b95048b7.png" height="50px" align="right"/></a>
+
 [Cooler files](https://github.com/mirnylab/cooler) store genome contact matrices as [HDF](https://support.hdfgroup.org/HDF5/) files. Normal cooler files store data at one resolution. To support zooming, they need to be converted to multi-resolution cooler files:
 
 ```
@@ -55,6 +57,8 @@ docker exec higlass-container python higlass-server/manage.py \
 
 ### BigWig Files
 
+<a href="Line-tracks"><img src="https://cloud.githubusercontent.com/assets/2143629/24176389/0acb6b8c-0e72-11e7-9396-5e0e7a242d82.png" height="50px" align="right"/></a>
+
 [BigWig files](https://genome.ucsc.edu/goldenpath/help/bigWig.html) need to be processed using the [clodius](https://github.com/hms-dbmi/clodius) package before they can be displayed in higlass:
 
 ```
@@ -75,6 +79,8 @@ docker exec higlass-container python higlass-server/manage.py \
 ```
 
 ### Gene annotation files
+
+<a href="Gene-annotations"><img src="https://cloud.githubusercontent.com/assets/2143629/24176594/48af7d98-0e73-11e7-8a10-81c5e64b41be.png" height="50px" align="right" /></a>
 
 Gene annotation files store information about exons, introns and gene names. They are sqlite3 db files with a schema that is compatible with [higlass-server](https://github.com/hms-dbmi/higlass-server). Creating these files first requires a bed-like list of gene annotations:
 
