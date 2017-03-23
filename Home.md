@@ -73,3 +73,35 @@ docker exec higlass-container python higlass-server/manage.py \
   --coordSystem hg19 \
   --name "Some 1D genomic data"
 ```
+
+### Gene annotation files
+
+Gene annotation files store information about exons, introns and gene names. They are sqlite3 db files with a schema that is compatible with [higlass-server](https://github.com/hms-dbmi/higlass-server). Creating these files first requires a bed-like list of gene annotations:
+
+```
+chr5	176022802	176037131	GPRIN1	7	-	union_114787	114787	protein-coding	G protein regulated inducer of neurite outgrowth 1	176023808	176026835	176022802,176036999	176026878,176037131
+chr8	56015016	56438710	XKR4	8	+	union_114786	114786	protein-coding	XK, Kell blood group complex subunit-related family, member 4	56015048	56436786	56015016,56270237,56435839	56015854,56270437,56438710
+```
+
+These can be generated from publicly available data as described in the [clodius wiki](https://github.com/hms-dbmi/clodius/wiki/Gene-annotations). This bed-like file then needs to be aggregated for multiple resolutions and converted to an sqlite3 db file using [clodius](https://github.com/hms-dbmi/clodius):
+
+```
+pip install clodius
+clodius aggregate bedfile \
+    --max-per-tile 20 --importance-column 5 \
+    --assembly hg19 \
+    --output-file gene-annotations.beddb
+    gene-annotations.bed
+```
+
+Once created, the gene annotations file can be loaded into higlass:
+
+```
+docker exec higlass-container python higlass-server/manage.py \
+  ingest_tileset \
+  --filename /tmp/gene-annotations.beddb \
+  --filetype beddb \
+  --datatype gene-annotation \
+  --coordSystem hg19 \
+  --name "Gene Annotations (hg19)"
+```
