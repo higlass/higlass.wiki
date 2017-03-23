@@ -12,6 +12,8 @@ The viewport projection track shows the bounds of one view on another. It is use
 * `projectionFillOpacity`: The opacity of the fill of the projection (0 to 1).
 * `projectionStrokeOpacity`: The opacity of the stroke of the projection (0 to 1).
 
+
+
 **Example configuration**
 
 ```json
