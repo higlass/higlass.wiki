@@ -31,7 +31,7 @@
 * [Line](Line-tracks)
 * [Viewport projection](Viewport-projection)
 
-**Developer Documentation**
+**[Developer Documentation](Developer-documentation)**
 * [Tiles and tiling](Tiles-and-tiling)
 * [File types and sizes](File-types)
 * [Example view config](View-config-file)
