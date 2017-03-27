@@ -49,10 +49,10 @@ This command will convert `matrix.cool` into a multires file and store the resul
 docker exec higlass-container python higlass-server/manage.py \
   ingest_tileset \
   --filename /tmp/matrix.multires.cool \
+  --datatype matrix \
   --filetype cooler \
   --coordSystem hg19 \
   --coordSystem2 hg19 \
-  --datatype matrix
 ```
 
 ### BigWig Files
