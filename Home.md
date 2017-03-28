@@ -52,7 +52,7 @@ docker exec higlass-container python higlass-server/manage.py \
   --datatype matrix \
   --filetype cooler \
   --coordSystem hg19 \
-  --coordSystem2 hg19 \
+  --coordSystem2 hg19
 ```
 
 ### BigWig Files
