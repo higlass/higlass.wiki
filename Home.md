@@ -50,9 +50,7 @@ docker exec higlass-container python higlass-server/manage.py \
   ingest_tileset \
   --filename /tmp/matrix.multires.cool \
   --datatype matrix \
-  --filetype cooler \
-  --coordSystem hg19 \
-  --coordSystem2 hg19
+  --filetype cooler 
 ```
 
 ### BigWig Files
@@ -74,7 +72,6 @@ docker exec higlass-container python higlass-server/manage.py \
   --filename /tmp/file.hitile \
   --filetype hitile \
   --datatype vector \
-  --coordSystem hg19 \
   --name "Some 1D genomic data"
 ```
 
