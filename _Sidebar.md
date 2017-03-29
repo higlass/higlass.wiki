@@ -20,6 +20,7 @@
 * [View synchronization](View-Operations#view-synchronization)
 * [View linking](View-Operations#view-linking)
 * [Syncing and linking](View-Operations#syncing-and-linking-at-the-same-time)
+* [Exporting and sharing](Exporting-and-sharing)
 
 **[Track Types](Track-types)**
 * [Rectangular heatmap](Rectangular-heatmap)
@@ -34,5 +35,4 @@
 **[Developer Documentation](Developer-documentation)**
 * [Tiles and tiling](Tiles-and-tiling)
 * [File types and sizes](File-types)
-* [Example view config](View-config-file)
 * [Displaying gene annotations](Gene-Annotations)
