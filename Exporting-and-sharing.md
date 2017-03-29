@@ -1,8 +1,11 @@
+
 <img src="https://cloud.githubusercontent.com/assets/2143629/24457770/1d45497e-1465-11e7-89e9-990dddbdf10b.png" align="right" />
 
 View compositions can be shared through the JSON configuration files defining them. Configuration files can be exported through the view config menu by either exporting as a JSON file or a hyperlink. To restore the composition, links can be clicked* and JSON files can be dragged onto the HiGlass client to load their contents.
 
-<img src="https://cloud.githubusercontent.com/assets/2143629/24458221/49bdfc2a-1466-11e7-906a-75c6d2fbbe40.png" />
+<img src="https://cloud.githubusercontent.com/assets/2143629/24458221/49bdfc2a-1466-11e7-906a-75c6d2fbbe40.png" width="400px" />
+
+Below is an example JSON config file.
 
 ```json
 {
@@ -104,3 +107,4 @@ View compositions can be shared through the JSON configuration files defining th
   }
 };
 ```
+
