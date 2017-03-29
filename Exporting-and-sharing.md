@@ -5,7 +5,7 @@ View compositions can be shared through the JSON configuration files defining th
 
 <img src="https://cloud.githubusercontent.com/assets/2143629/24458221/49bdfc2a-1466-11e7-906a-75c6d2fbbe40.png" width="300px" />
 
-Below is an example JSON config file.
+Below is an example JSON config file. It contains separate sections for each view along with a host of other information defining how the views in HiGlass are laid out, how they're linked to each other. Within each view are section for the tracks that it contains. Track definitions point to the dataset which they render and contain additional styling information.
 
 ```json
 {
