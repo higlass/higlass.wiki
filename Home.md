@@ -37,7 +37,8 @@ docker run --detach \
            --volume ~/tmp:/tmp \
            --name higlass-container \
            --host my.higlass.org \
-           gehlenborglab/higlass:v0.0.28```
+           gehlenborglab/higlass:v0.0.28
+```
 
 ## Processing and importing data
 
