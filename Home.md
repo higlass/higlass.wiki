@@ -36,7 +36,7 @@ docker run --detach \
            --volume ~/hg-data:/data \
            --volume ~/tmp:/tmp \
            --name higlass-container \
-           --host my.higlass.org \
+           -e SITE_URL=my.higlass.org \
            gehlenborglab/higlass:v0.0.28
 ```
 
