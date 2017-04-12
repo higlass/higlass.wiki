@@ -28,6 +28,17 @@ docker run --detach \
            gehlenborglab/higlass:v0.0.28
 ```
 
+For security reasons, an instance created this way will not be accessible from the outside world. To make it publicly available, please specify a hostname using the `SITE_URL` environment variable:
+
+```
+docker run --detach \
+           --publish 8989:80 \
+           --volume ~/hg-data:/data \
+           --volume ~/tmp:/tmp \
+           --name higlass-container \
+           --host my.higlass.org \
+           gehlenborglab/higlass:v0.0.28```
+
 ## Processing and importing data
 
 Large datasets need to be converted to multiple resolutions so that they can be [tiled and displayed](Tiles-and-tiling) using higlass. Unfortunately, due to the variety of data types available there are different procedures for different starting file types.
