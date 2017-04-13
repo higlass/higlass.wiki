@@ -25,7 +25,7 @@ docker run --detach \
            --volume ~/hg-data:/data \
            --volume ~/tmp:/tmp \
            --name higlass-container \
-           gehlenborglab/higlass:v0.0.44
+           gehlenborglab/higlass
 ```
 
 For security reasons, an instance created this way will not be accessible from the outside world. To make it publicly available, please specify a hostname using the `SITE_URL` environment variable:
@@ -37,7 +37,7 @@ docker run --detach \
            --volume ~/tmp:/tmp \
            --name higlass-container \
            -e SITE_URL=my.higlass.org \
-           gehlenborglab/higlass:v0.0.44
+           gehlenborglab/higlass
 ```
 
 ## Processing and importing data
