@@ -87,6 +87,27 @@ docker exec higlass-container python higlass-server/manage.py \
   --name "Some 1D genomic data"
 ```
 
+### Bed-like files
+
+<a href="Line-tracks"><img src="https://cloud.githubusercontent.com/assets/2143629/24176389/0acb6b8c-0e72-11e7-9396-5e0e7a242d82.png" height="50px" align="right"/></a>
+
+Data can be imported from text files which have a bed-like format:
+
+```
+chrom   start   end     eigU    eigT    eigN    GC
+chr1    3000000 3020000 -0.30001076078261446    -0.28139497528740076    -0.4257141574669923     0.39005
+chr1    3020000 3040000 -0.6506417814728713     -0.04220806911621135    -0.7562304803612467     0.3995
+chr1    3040000 3060000 -0.5962263338769729     -0.58579839698137       -0.5406451925771123     0.38845
+```
+
+These files need to be aggregated and converted to hitile files using `clodius`:
+
+`clodius aggregate bedlike file.tsv`
+
+The columns containing the chromosome name (`--chromosome-col`), the starting position (`--from-pos-col`), the ending position (`--to-pos-col`) and the values (`--value-col`) can be specified as 1-based parameters. They default to 1,2,3 and 4, respectively. The genome assembly defaults to hg19 but can be changed using the `--assembly` parameter.
+
+**Note**: The entries in the bedlike file must be sorted so that the order of the chromosomes matches the order defined in the [negspy](https://github.com/pkerpedjiev/negspy/tree/master/negspy/data) package (e.g. [hg19/chromOrder.txt](https://github.com/pkerpedjiev/negspy/blob/master/negspy/data/hg19/chromOrder.txt)). For assemblies such as `hg19` and `mm9` this defaults to a semantic ordering (e.g. chr1, chr2, chr3... chrX, chrY, chrM).
+
 ### Gene annotation files
 
 <a href="Gene-annotations"><img src="https://cloud.githubusercontent.com/assets/2143629/24176594/48af7d98-0e73-11e7-8a10-81c5e64b41be.png" height="50px" align="right" /></a>
