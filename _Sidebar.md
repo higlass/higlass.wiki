@@ -4,6 +4,7 @@
 * [Importing data](Home#processing-and-importing-data)
   - [Cooler files](Home#cooler-files)
   - [BigWig files](Home#bigwig-files)
+  - [Bed-like files](Home#bed-like-files)
   - [Gene annotation files](Home#gene-annotation-files)
 
 **[Common Tasks](Common-Tasks)**
