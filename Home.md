@@ -102,7 +102,10 @@ chr1    3040000 3060000 -0.5962263338769729     -0.58579839698137       -0.54064
 
 These files need to be aggregated and converted to hitile files using `clodius`:
 
-`clodius aggregate bedlike file.tsv`
+```
+pip install clodius
+clodius aggregate bedlike file.tsv --output-file file.hitile --assembly hg19
+```
 
 The columns containing the chromosome name (`--chromosome-col`), the starting position (`--from-pos-col`), the ending position (`--to-pos-col`) and the values (`--value-col`) can be specified as 1-based parameters. They default to 1,2,3 and 4, respectively. The genome assembly defaults to hg19 but can be changed using the `--assembly` parameter.
 
