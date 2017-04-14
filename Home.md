@@ -87,11 +87,11 @@ docker exec higlass-container python higlass-server/manage.py \
   --name "Some 1D genomic data"
 ```
 
-### Bed-like files
+### bedGraph files
 
 <a href="Line-tracks"><img src="https://cloud.githubusercontent.com/assets/2143629/24176389/0acb6b8c-0e72-11e7-9396-5e0e7a242d82.png" height="50px" align="right"/></a>
 
-Data can be imported from text files which have a bed-like format:
+Data can be imported from text files which have a [bedGraph](https://genome.ucsc.edu/goldenpath/help/bedgraph.html)-like format:
 
 ```
 chrom   start   end     eigU    eigT    eigN    GC
@@ -104,7 +104,7 @@ These files need to be aggregated and converted to hitile files using `clodius`:
 
 ```
 pip install clodius
-clodius aggregate bedlike file.tsv --output-file file.hitile --assembly hg19
+clodius aggregate bedgraph file.tsv --output-file file.hitile --assembly hg19
 ```
 
 The columns containing the chromosome name (`--chromosome-col`), the starting position (`--from-pos-col`), the ending position (`--to-pos-col`) and the values (`--value-col`) can be specified as 1-based parameters. They default to 1,2,3 and 4, respectively. The genome assembly defaults to hg19 but can be changed using the `--assembly` parameter.
