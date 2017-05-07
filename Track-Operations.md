@@ -1,1 +1,1 @@
-.
+Track operations are actions that affect how tracks are displayed and how they interact with one another. To access the track operations menu, click on the cog icon that appears when the mouse is over a track.
