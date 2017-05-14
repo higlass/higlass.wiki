@@ -40,6 +40,14 @@ docker run --detach \
            gehlenborglab/higlass
 ```
 
+To use the admin interface for managing the available datasets, a superuser needs to created:
+
+```
+docker exec -it higlass-container higlass-server/manage.py createsuperuser
+```
+
+Once a username and password are created, the admin interface can be accessed at `http://127.0.0.1:8989/admin`.
+
 ## Processing and importing data
 
 Large datasets need to be converted to multiple resolutions so that they can be [tiled and displayed](Tiles-and-tiling) using higlass. Unfortunately, due to the variety of data types available there are different procedures for different starting file types.
