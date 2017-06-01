@@ -79,10 +79,11 @@ To be able to add a track using the "Add Track" dialog (accessed using the plus 
     }
 ```
 
-```
-type: 'horizontal-1d-tiles',
-datatype: ['vector', 'stacked-interval', 'gene-annotation'],
-```
+This tells HiGlass, that whenever it encounters a tileset containing data of the type `vector` it can display it using `horizontal-boxplot` track. It tells it that it can be placed in `horizontal` orientation, which means it can only be added as a top or bottom track. The `thumbnail` option is null because we haven't specified a thumbnail for this track. The available options mean that we can set the position of the label (dataset name) position, color, opacity as well as the axis position and type of scaling (e.g. log or linear) of data as options. We also provide some default values for these options in case they're not specified.
+
+That's it. The `horizontal-boxplot` track should now be ready to use. What follows in this page are some scattered thoughts on the nitty gritty topics of scales and tiles. They can be ignored for unless a more thorough understanding of the track operations is desired.
+
+### Advanced Track Topics (under construction)
 
 #### Scales
 
