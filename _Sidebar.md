@@ -37,3 +37,4 @@
 * [Tiles and tiling](Tiles-and-tiling)
 * [File types and sizes](File-types)
 * [Displaying gene annotations](Gene-Annotations)
+* [Adding a new track type](Adding-a-new-track-type)
