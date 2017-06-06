@@ -18,7 +18,8 @@ The simple example below stops any running higlass containers, removes them, pul
 docker stop higlass-container; 
 docker rm higlass-container;
 
-docker pull gehlenborglab/higlass:v0.0.62 
+docker pull gehlenborglab/higlass:v0.0.62 # higher versions are experimental and likely don't work
+
 
 docker run --detach \
            --publish 8989:80 \
