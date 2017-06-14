@@ -57,19 +57,19 @@ Large datasets need to be converted to multiple resolutions so that they can be 
 
 <a href="Rectangular-heatmap"><img src="https://cloud.githubusercontent.com/assets/2143629/24176191/e66e26e0-0e70-11e7-84fd-e945b95048b7.png" height="50px" align="right"/></a>
 
-[Cooler files](https://github.com/mirnylab/cooler) store genome contact matrices as [HDF](https://support.hdfgroup.org/HDF5/) files. Normal cooler files store data at one resolution. To support zooming, they need to be converted to multi-resolution cooler files:
+[Cooler files](https://github.com/mirnylab/cooler) store genome contact matrices as [HDF](https://support.hdfgroup.org/HDF5/) files. Typical cooler files store data at one resolution. To support zooming, they need to be converted to multi-resolution cooler files. Starting with the highest resolution you would like to visualize in a file called `matrix.cool`:
 
 ```
 pip install cooler
-cooler coarsegrain matrix.cool
+cooler zoomify --balance matrix.cool
 ```
 
-This command will convert `matrix.cool` into a multires file and store the result as `matrix.multires.cool`. This can then be loaded into higlass:
+This command will aggregate the contact matrix in `matrix.cool` to produce multiple normalized zoom levels, storing the resulting contact matrices in `matrix.multi.cool`. This can then be loaded into higlass:
 
 ```
 docker exec higlass-container python higlass-server/manage.py \
   ingest_tileset \
-  --filename /tmp/matrix.multires.cool \
+  --filename /tmp/matrix.multi.cool \
   --datatype matrix \
   --filetype cooler 
 ```
