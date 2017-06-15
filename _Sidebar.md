@@ -5,6 +5,7 @@
   - [Cooler files](Home#cooler-files)
   - [BigWig files](Home#bigwig-files)
   - [Bed-like files](Home#bed-like-files)
+  - [Bedpe-like files](Home#bedpe-like-files)
   - [Gene annotation files](Home#gene-annotation-files)
 
 **[Common Tasks](Common-Tasks)**
