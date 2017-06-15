@@ -138,7 +138,7 @@ These can be aggregated using [clodius](https://github.com/hms-dbmi/clodius):
 clodius aggregate bedpe \
 	--assembly hg19 \
 	--chr1-col 1 --from1-col 2 --to1-col 3 \
-	--chr2-col 1 --from2-col 2 --to2-col 3 \
+	--chr2-col 4 --from2-col 5 --to2-col 6 \
 	--output-file domains.txt.multires \
 	domains.txt
 ```
