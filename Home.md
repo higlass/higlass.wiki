@@ -120,6 +120,39 @@ The columns containing the chromosome name (`--chromosome-col`), the starting po
 
 **Note**: The entries in the bedlike file must be sorted so that the order of the chromosomes matches the order defined in the [negspy](https://github.com/pkerpedjiev/negspy/tree/master/negspy/data) package (e.g. [hg19/chromOrder.txt](https://github.com/pkerpedjiev/negspy/blob/master/negspy/data/hg19/chromOrder.txt)). For assemblies such as `hg19` and `mm9` this defaults to a semantic ordering (e.g. chr1, chr2, chr3... chrX, chrY, chrM).
 
+### Bedpe-like files
+
+<a href="Gene-annotations"><img src="https://user-images.githubusercontent.com/2143629/27185752-4bf29b8c-51b4-11e7-80ce-131b2b7a9c05.png" height="40px" align="right" /></a>
+
+2D annotations often have a two start and end points:
+
+```
+chr10   74160000        74720000	chr10	74165000	74725000
+chr12   120920000       121640000	chr12	120925000	121645000
+chr15   86360000        88840000	chr15	86365000	88845000
+```
+
+These can be aggregated using [clodius](https://github.com/hms-dbmi/clodius):
+
+```
+clodius aggregate bedpe \
+	--assembly hg19 \
+	--chr1-col 1 --from1-col 2 --to1-col 3 \
+	--chr2-col 1 --from2-col 2 --to2-col 3 \
+	--output-file domains.txt.multires \
+	domains.txt
+```
+
+Once created, they can be entered into higlass using docker:
+
+```
+docker exec higlass-container python higlass-server/manage.py \
+  ingest_tileset \
+  --filename /tmp/domains.txt.multires.db \
+  --filetype bed2ddb \
+  --datatype 2d-rectangle-domain
+```
+
 ### Gene annotation files
 
 <a href="Gene-annotations"><img src="https://cloud.githubusercontent.com/assets/2143629/24176594/48af7d98-0e73-11e7-8a10-81c5e64b41be.png" height="50px" align="right" /></a>
