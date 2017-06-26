@@ -73,3 +73,14 @@ width="250px" align="right" />
 ### Syncing and linking at same time
 
 A common operation is taking the zoom level and location from a different view and linking their zooms and locations. This is useful when one wishes to compare identical locations in multiple samples. While this operation can be accomplished by first **taking the zoom and location** and then **linking the zoom and location**, we've also included a convenience menu option which performs both operations with one action.
+
+### Searching for a gene or genomic coordinate
+
+It's possible to search for a particular locus using the genome position search box:
+
+![image](https://user-images.githubusercontent.com/2143629/27561033-83c7e844-5a94-11e7-8720-e9af85499026.png)
+
+If the genome position search box isn't visible, it can be enabled by toggling it in the view config menu:
+
+<img src="https://user-images.githubusercontent.com/2143629/27560996-5410137e-5a94-11e7-8861-b8a28280542a.png"
+ />
