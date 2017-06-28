@@ -4,7 +4,7 @@
 * [Importing data](Home#processing-and-importing-data)
   - [Cooler files](Home#cooler-files)
   - [BigWig files](Home#bigwig-files)
-  - [bedGraph files](Home#bedgraph-files
+  - [bedGraph files](Home#bedgraph-files)
   - [Bedpe-like files](Home#bedpe-like-files)
   - [Gene annotation files](Home#gene-annotation-files)
 
