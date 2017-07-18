@@ -18,7 +18,7 @@ The simple example below stops any running higlass containers, removes them, pul
 docker stop higlass-container; 
 docker rm higlass-container;
 
-docker pull gehlenborglab/higlass:v0.0.62 # higher versions are experimental and likely don't work
+docker pull gehlenborglab/higlass:v0.2.5 # higher versions are experimental and likely don't work
 
 
 docker run --detach \
@@ -26,7 +26,7 @@ docker run --detach \
            --volume ~/hg-data:/data \
            --volume ~/tmp:/tmp \
            --name higlass-container \
-           gehlenborglab/higlass:v0.0.62
+           gehlenborglab/higlass:v0.2.5
 ```
 
 For security reasons, an instance created this way will not be accessible from the outside world. To make it publicly available, please specify a hostname using the `SITE_URL` environment variable:
@@ -38,7 +38,7 @@ docker run --detach \
            --volume ~/tmp:/tmp \
            --name higlass-container \
            -e SITE_URL=my.higlass.org \
-           gehlenborglab/higlass:v0.0.62
+           gehlenborglab/higlass:v0.2.5
 ```
 
 To use the admin interface for managing the available datasets, a superuser needs to created:
