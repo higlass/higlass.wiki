@@ -9,7 +9,7 @@
   - [Gene annotation files](Home#gene-annotation-files)
 
 **[Common Tasks](Common-Tasks)**
-* [Adding a new track](Common-Tasks#adding-a-new-tracks)
+* [Adding a new track](Common-Tasks#adding-a-new-track)
 * [Resizing a view](Common-Tasks#resizing-a-view)
 * [Adding and removing views](Common-Tasks#adding-and-removing-views)
 * [Replacing tracks](Common-Tasks#replacing-tracks)
