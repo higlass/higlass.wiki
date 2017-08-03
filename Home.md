@@ -28,6 +28,7 @@ docker run --detach \
            --name higlass-container \
            gehlenborglab/higlass:v0.2.5
 ```
+The higlass website should now be visible at `http://localhost:8989`. Take a look at the documentation for [adding a new track](https://github.com/hms-dbmi/higlass/wiki/Common-Tasks#adding-a-new-track) to see how to display data.
 
 For security reasons, an instance created this way will not be accessible from the outside world. To make it publicly available, please specify a hostname using the `SITE_URL` environment variable:
 
