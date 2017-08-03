@@ -47,7 +47,7 @@ To use the admin interface for managing the available datasets, a superuser need
 docker exec -it higlass-container higlass-server/manage.py createsuperuser
 ```
 
-Once a username and password are created, the admin interface can be accessed at `http://127.0.0.1:8989/admin`.
+Once a username and password are created, the admin interface can be accessed at `http://localhost:8989/admin`.
 
 ## Processing and importing data
 
