@@ -16,7 +16,7 @@
 * [Changing a heatmap's colormap](Common-Tasks#changing-a-heatmaps-colormap)
 * [Adding track labels](Common-Tasks#adding-track-labels)
 
-**[View Operations](View-operations)**
+**[View Operations](View-Operations)**
 * [Adding new views](View-Operations#adding-new-views)
 * [Closing views](View-Operations#closing-views)
 * [View synchronization](View-Operations#view-synchronization)
