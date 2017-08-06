@@ -25,7 +25,7 @@
 * [Exporting and sharing](Exporting-and-sharing)
 
 **[Track Types](Track-types)**
-* [Rectangular heatmap](Rectangular-heatmap)
+* [Rectangular heatmap](Rectangular-Heatmap)
 * [Horizontal and vertical heatmaps](Horizontal-and-vertical-heatmaps)
 * [Chromosome axis](Chromosome-axis)
 * [Chromosome grid](Chromosome-grid)
@@ -34,7 +34,7 @@
 * [Line](Line-tracks)
 * [Viewport projection](Viewport-projection)
 
-**[Developer Documentation](Developer-documentation)**
+**[Developer Documentation](Developer-Documentation)**
 * [Tiles and tiling](Tiles-and-tiling)
 * [File types and sizes](File-types)
 * [Displaying gene annotations](Gene-Annotations)
