@@ -74,6 +74,30 @@ docker exec higlass-container python higlass-server/manage.py \
   --datatype matrix \
   --filetype cooler 
 ```
+### Creating cooler files from contacts
+
+If a cooler file doesn't already exist, it can be created from a list of contacts and a set of chromosome sizes:
+
+```
+hg38_chr1       124478180       -       hg38_chr1       121966441       +       1
+hg38_chr1       124478180       -       hg38_chr1       121760032       +       1
+```
+
+Using the following commands:
+
+```
+CHROMSIZES_FILE=hg19.chrom.sizes
+BINSIZE=10000
+CONTACTS_FILE=contacts.bedpe
+
+cooler makebins $CHROMSIZES_FILE $BINSIZE > bins.10kb.bed
+cooler csort --nproc 4 -c1 1 -p1 2 -s1 3 -c2 4 -p2 5 -s2 6 $CHROMSIZES_FILE $CONTACTS -o $CONTACTS_FILE.sorted
+cooler cload bins.10kb.bed $CONTACTS_FILE.sorted out.cool
+cooler zoomify --no-balance out.cool
+```
+
+hg38_chr1       124478180       -       hg38_chr1       121966441       +       1
+hg38_chr1       124478180       -       hg38_chr1       121760032       +       1
 
 ### BigWig Files
 
