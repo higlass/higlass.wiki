@@ -96,9 +96,6 @@ cooler cload bins.10kb.bed $CONTACTS_FILE.sorted out.cool
 cooler zoomify --no-balance out.cool
 ```
 
-hg38_chr1       124478180       -       hg38_chr1       121966441       +       1
-hg38_chr1       124478180       -       hg38_chr1       121760032       +       1
-
 ### BigWig Files
 
 <a href="Line-tracks"><img src="https://cloud.githubusercontent.com/assets/2143629/24176389/0acb6b8c-0e72-11e7-9396-5e0e7a242d82.png" height="50px" align="right"/></a>
