@@ -91,7 +91,11 @@ BINSIZE=10000
 CONTACTS_FILE=contacts.bedpe
 
 cooler makebins $CHROMSIZES_FILE $BINSIZE > bins.10kb.bed
-cooler csort --nproc 4 -c1 1 -p1 2 -s1 3 -c2 4 -p2 5 -s2 6 $CHROMSIZES_FILE $CONTACTS -o $CONTACTS_FILE.sorted
+cooler csort --nproc 4 -c1 1 -p1 2 -s1 3 -c2 4 -p2 5 -s2 6 \
+     -o $CONTACTS_FILE.sorted  \
+     $CONTACTS_FILE \
+     $CHROMSIZES_FILE 
+
 cooler cload bins.10kb.bed $CONTACTS_FILE.sorted out.cool
 cooler zoomify --no-balance out.cool
 ```
