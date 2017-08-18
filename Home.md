@@ -176,7 +176,7 @@ docker exec higlass-container python higlass-server/manage.py \
   ingest_tileset \
   --filename /tmp/domains.txt.multires.db \
   --filetype bed2ddb \
-  --datatype 2d-rectangle-domain
+  --datatype 2d-rectangle-domains
 ```
 
 ### Gene annotation files
