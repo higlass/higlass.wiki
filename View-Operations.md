@@ -23,7 +23,7 @@ width="600px"/>
 
 ## View synchronization
 
-While scales between views are generally independent, it is possible to take to transfer the scales of one view onto another. 
+While scales between views are generally independent, it is possible to synchronize the axes of one view with another. 
 
 ### Take zoom from
 
