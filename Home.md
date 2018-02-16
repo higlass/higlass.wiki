@@ -110,6 +110,7 @@ cooler zoomify --no-balance out.cool
 pip install clodius
 clodius aggregate bigwig file.bigwig
 ```
+The default bigwig aggregation will assume that the chromosome sizes are from hg19. To aggregate for a different assembly use the `--assembly` option. E.g. `--assembly mm9`. It is also possible to pass in a set of chromosome size with the `--chromsizes-filename` option. Even though chromosome sizes are stored in the bigWig file, the conversion script requires a an ordering as provided by the `chromsizes-filename` to produce the `hitile` file.
 
 This will convert `file.bigwig` into a higlass-legible file. If no filename is specified using the `--output-file` option, the original extension is replaced with `.hitile`. This `hitile` file can then be loaded into higlass:
 
