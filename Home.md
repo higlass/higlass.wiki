@@ -84,7 +84,7 @@ chr1       124478180       -       chr1       121760032       +
 ...
 ```
 
-Using the following commands:
+It can be aggregated into a multi-resolution cooler using the following commands:
 
 ```
 CHROMSIZES_FILE=hg19.chrom.sizes
