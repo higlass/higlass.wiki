@@ -76,28 +76,27 @@ docker exec higlass-container python higlass-server/manage.py \
 ```
 ### Creating cooler files from contacts
 
-If a cooler file doesn't already exist, it can be created from a list of contacts and a set of chromosome sizes:
+If a cooler file doesn't already exist, it can be created from a list of contacts (positions of pairs of genomic loci) and a set of chromosome sizes. The order of the chromosomes in the chromosome sizes file should match the coordinate system used in HiGlass. Here's an example of a tab-delimited contact list (i.e. pairs file):
 
 ```
-hg38_chr1       124478180       -       hg38_chr1       121966441       +       1
-hg38_chr1       124478180       -       hg38_chr1       121760032       +       1
+chr1       124478180       -       chr1       121966441       +
+chr1       124478180       -       chr1       121760032       +
+...
 ```
 
 Using the following commands:
 
 ```
 CHROMSIZES_FILE=hg19.chrom.sizes
-BINSIZE=10000
-CONTACTS_FILE=contacts.bedpe
+BINSIZE=1000
+CONTACTS_FILE=contacts.tsv
 
-cooler makebins $CHROMSIZES_FILE $BINSIZE > bins.10kb.bed
-cooler csort --nproc 4 -c1 1 -p1 2 -s1 3 -c2 4 -p2 5 -s2 6 \
-     -o $CONTACTS_FILE.sorted  \
-     $CONTACTS_FILE \
-     $CHROMSIZES_FILE 
+cooler cload pairs -c1 1 -p1 2 -c2 4 -p2 5 \
+     $CHROMSIZES_FILE:$BINSIZE \
+     $CONTACTS_FILE.sorted \
+     out.cool
 
-cooler cload pairix bins.10kb.bed $CONTACTS_FILE.sorted out.cool
-cooler zoomify --no-balance out.cool
+cooler zoomify out.cool
 ```
 
 ### BigWig Files
