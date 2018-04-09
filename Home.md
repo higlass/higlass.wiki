@@ -76,7 +76,7 @@ docker exec higlass-container python higlass-server/manage.py \
 ```
 ### Creating cooler files from contacts
 
-If a cooler file doesn't already exist, it can be created from a list of contacts (positions of pairs of genomic loci) and a set of chromosome sizes. Here's an example of a tab-delimited contact list (i.e. pairs file):
+If a cooler file doesn't already exist, it can be created from a list of contacts (positions of pairs of genomic loci) and a set of chromosome sizes. Here's an example of a tab-delimited contact list or "pairs file":
 
 ```
 chr1       124478180       -       chr1       121966441       +
