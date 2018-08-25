@@ -22,4 +22,11 @@
 <a href="https://github.com/hms-dbmi/higlass-multivec">Multivec</a>
 </td>
 </tr>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/2143629/44622796-6bab2200-a88e-11e8-8a2d-8a3e3b577604.png" width="200">
+</td>
+<td>
+<a href="https://github.com/pkerpedjiev/higlass-time-interval-track">Time Interval Track</a>
+</td>
 </table>
