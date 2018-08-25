@@ -8,8 +8,6 @@
   - [Bedpe-like files](Home#bedpe-like-files)
   - [Gene annotation files](Home#gene-annotation-files)
 
-** [Example Tracks](Example-Tracks) **
-
 **[Common Tasks](Common-Tasks)**
 * [Adding a new track](Common-Tasks#adding-a-new-track)
 * [Resizing a view](Common-Tasks#resizing-a-view)
@@ -41,3 +39,5 @@
 * [File types and sizes](File-types)
 * [Displaying gene annotations](Gene-Annotations)
 * [Adding a new track type](Adding-a-new-track-type)
+
+**[Example Custom Tracks](Example-Tracks)**
