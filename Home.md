@@ -18,7 +18,7 @@ The simple example below stops any running higlass containers, removes them, pul
 docker stop higlass-container; 
 docker rm higlass-container;
 
-docker pull gehlenborglab/higlass:v0.2.60 # higher versions are experimental and may or may not work
+docker pull gehlenborglab/higlass:v0.4.17 # higher versions are experimental and may or may not work
 
 
 docker run --detach \
@@ -26,7 +26,7 @@ docker run --detach \
            --volume ~/hg-data:/data \
            --volume ~/tmp:/tmp \
            --name higlass-container \
-           gehlenborglab/higlass:v0.2.60
+           gehlenborglab/higlass:v0.4.17
 ```
 The higlass website should now be visible at `http://localhost:8989`. Take a look at the documentation for [adding a new track](https://github.com/hms-dbmi/higlass/wiki/Common-Tasks#adding-a-new-track) to see how to display data.
 
@@ -39,7 +39,7 @@ docker run --detach \
            --volume ~/tmp:/tmp \
            --name higlass-container \
            -e SITE_URL=my.higlass.org \
-           gehlenborglab/higlass:v0.2.45
+           gehlenborglab/higlass:v0.4.17
 ```
 
 To use the admin interface for managing the available datasets, a superuser needs to created:
