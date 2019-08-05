@@ -1,2 +1,2 @@
-For stable, up-to-date documentation, please visit [docs.higlass.io](https://docs.higlass.io/).
+Looking for documentation? Head on over to [docs.higlass.io](https://docs.higlass.io/)!
 
