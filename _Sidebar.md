@@ -1,5 +1,4 @@
 **[Overview](Home)**
-* [Demo](Home#demo)
 * [Running locally](Running-locally)
 * [Importing data](Processing-and-importing-data)
   - [Cooler files](Processing-and-importing-data#cooler-files)
