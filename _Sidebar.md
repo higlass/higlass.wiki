@@ -1,11 +1,13 @@
-**[Overview](Home)**
-* [Running locally](Running-locally)
-* [Importing data](Processing-and-importing-data)
-  - [Cooler files](Processing-and-importing-data#cooler-files)
-  - [BigWig files](Processing-and-importing-data#bigwig-files)
-  - [bedGraph files](Processing-and-importing-data#bedgraph-files)
-  - [Bedpe-like files](Processing-and-importing-data#bedpe-like-files)
-  - [Gene annotation files](Processing-and-importing-data#gene-annotation-files)
+**[Home](Home)**
+
+**[Setup](Setup)**
+* [Running locally](Setup#running-locally)
+* [Importing data](Setup#Processing-and-importing-data)
+  - [Cooler files](Setup#Processing-and-importing-data#cooler-files)
+  - [BigWig files](Setup#Processing-and-importing-data#bigwig-files)
+  - [bedGraph files](Setup#Processing-and-importing-data#bedgraph-files)
+  - [Bedpe-like files](Setup#Processing-and-importing-data#bedpe-like-files)
+  - [Gene annotation files](Setup#Processing-and-importing-data#gene-annotation-files)
 
 **[Common Tasks](Common-Tasks)**
 * [Adding a new track](Common-Tasks#adding-a-new-track)
